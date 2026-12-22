@@ -67,9 +67,10 @@ expected = "いっかん"
 input = "一票"
 expected = "いっぴょう"
 
+# DISABLED: 三票 -- 2026-11-03 第28回で さんぴょう に変えた (2026-12-22 user 確認)
 [[test]]
 input = "三票"
-expected = "さんびょう"
+expected = "さんぴょう"
 
 # ─── simple→objects 移動 counter promotion (2026-06-19) ───
 [[test]]
