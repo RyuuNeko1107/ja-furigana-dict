@@ -418,6 +418,10 @@ reading = "カンキ"
 
 [[entries."寒気".match]]
 reading = "サムケ"
+input_contains_any = ["腹痛", "発熱", "頭痛", "吐き気"]
+
+[[entries."寒気".match]]
+reading = "サムケ"
 next_eq = "が"
 next2_starts_any = [
   "する",
