@@ -22489,7 +22489,7 @@ default = "むく"
 # 「椛」 default 「かば」 (= 「椛」 訓のみ、 国字)
 [[kanji]]
 char = "椛"
-default = "かば"
+default = "もみじ"   # 人名の 椛 は もみじ (かば は 樺 の意味でまれ)
 
 # 「椰」 default 「やし」 (= 「椰子」 訓主体)
 [[kanji]]

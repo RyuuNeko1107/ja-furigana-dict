@@ -178,3 +178,65 @@ expected = "えがきおわってみえてくるあらをなおす"
 input = "濃ーいお茶"
 mode = "hiragana"
 expected = "こーいおちゃ"
+
+# 第96回 続き: 件数 3〜4 の組
+
+[[case]]
+input = "徒町小鈴ちゃんかわいい"
+mode = "hiragana"
+expected = "かちまちこすずちゃんかわいい"
+
+[[case]]
+input = "茉莉花官吏伝の新刊を読んだ"
+mode = "hiragana"
+expected = "まりかかんりでんのしんかんをよんだ"
+
+[[case]]
+input = "四六時中ずっと考えてる"
+mode = "hiragana"
+expected = "しろくじちゅうずっとかんがえてる"
+
+[[case]]
+input = "感情をぶっ放さずにいられない"
+mode = "hiragana"
+expected = "かんじょうをぶっぱなさずにいられない"
+
+[[case]]
+input = "優しかったり、厳しかったりする"
+mode = "hiragana"
+expected = "やさしかったり、きびしかったりする"
+
+[[case]]
+input = "明日舞洲行くか"
+mode = "hiragana"
+expected = "あしたまいしまいくか"
+
+[[case]]
+input = "顕仁親王の話"
+mode = "hiragana"
+expected = "あきひとしんのうのはなし"
+
+[[case]]
+input = "綴理先輩がかわいい"
+mode = "hiragana"
+expected = "つづりせんぱいがかわいい"
+
+[[case]]
+input = "ゴミ箱を漁れたらいいな"
+mode = "hiragana"
+expected = "ごみばこをあされたらいいな"
+
+[[case]]
+input = "大根の擦りおろしを入れる"
+mode = "hiragana"
+expected = "だいこんのすりおろしをいれる"
+
+[[case]]
+input = "椛さん、こんばんは"
+mode = "hiragana"
+expected = "もみじさん、こんばんは"
+
+[[case]]
+input = "本編の燈哉さんが好き"
+mode = "hiragana"
+expected = "ほんぺんのとうやさんがすき"
