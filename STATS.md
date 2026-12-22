@@ -24,14 +24,14 @@ git に commit されている master HEAD の状態を基準にする。
 | カテゴリ | エントリ数 | サイズ |
 |---|---:|---:|
 | [**単漢字**](#単漢字) (`core/unihan/*`、 水準別 5 ファイル) | **40,654** | **728 KB** |
-| [**熟語**](#熟語) (`core/jukugo/*`、手動 PR メンテ) | **53,012** | **2.08 MB** |
+| [**熟語**](#熟語) (`core/jukugo/*`、手動 PR メンテ) | **53,015** | **2.08 MB** |
 | [**作品造語**](#作品造語) (`core/works/*`、作品単位 1 ファイル) | **1,706** | **133 KB** |
 | [**外来語**](#外来語) (`core/loanwords/*`、IT 用語等の英字 surface) | **3,717** | **102 KB** |
-| [**分類前 inbox**](#分類前-inbox) (`core/_inbox.toml`、 後で振り分ける一時置き場) | **1,518** | **124 KB** |
-| [**単漢字 [[kanji]] format**](#単漢字-kanji-format) (`core/kanji/*`、 default + 文脈分岐 reading) | **2,796** | **403 KB** |
+| [**分類前 inbox**](#分類前-inbox) (`core/_inbox.toml`、 後で振り分ける一時置き場) | **1,561** | **126 KB** |
+| [**単漢字 [[kanji]] format**](#単漢字-kanji-format) (`core/kanji/*`、 default + 文脈分岐 reading) | **2,796** | **404 KB** |
 | [**異体字**](#異体字) (`rules/compat.toml`) | **436** | **6.1 KB** |
 | [**エンジンルール**](#エンジンルール) (`rules/`) | **1,119** | **84 KB** |
-| **合計** | **104,958** | **3.62 MB** |
+| **合計** | **105,004** | **3.63 MB** |
 <!-- AUTO-GENERATED:SUMMARY:END -->
 
 ## 内訳
@@ -56,7 +56,7 @@ git に commit されている master HEAD の状態を基準にする。
 
 `core/jukugo/<genre>/*` — 手動 PR メンテのジャンル別 jukugo (≥ 2 字 surface)。 lib の Step 3 (jukugo lookup) で Lindera より優先採用。 各 genre dir の `_genre.toml` がカテゴリ description を持つ。
 
-**合計**: 53,012 件 / 2.08 MB (genre 6 区分)
+**合計**: 53,015 件 / 2.08 MB (genre 6 区分)
 
 #### 自然・生命
 
@@ -109,7 +109,7 @@ git に commit されている master HEAD の状態を基準にする。
 | [`core/jukugo/society/terms.toml`](core/jukugo/society/terms.toml) | 1,345 | 44 KB | 専門用語 (医学・法律・科学・歴史・宗教・古典・学術) |
 | [`core/jukugo/society/history.toml`](core/jukugo/society/history.toml) | 1,041 | 38 KB | 歴史用語 (日本史の制度 / 事件 / 文化概念) |
 | [`core/jukugo/society/medicine.toml`](core/jukugo/society/medicine.toml) | 894 | 31 KB | 医学 / 医療 (病名 / 症状 / 解剖 / 処置の難読) |
-| [`core/jukugo/society/slang.toml`](core/jukugo/society/slang.toml) | 192 | 6.4 KB | スラング (ネット用語・俗語・配信/ゲーム用語・略語) |
+| [`core/jukugo/society/slang.toml`](core/jukugo/society/slang.toml) | 195 | 6.5 KB | スラング (ネット用語・俗語・配信/ゲーム用語・略語) |
 | [`core/jukugo/society/finance.toml`](core/jukugo/society/finance.toml) | 142 | 5.9 KB | 経済金融 (商品 / 市場 / 会計 / 税務 / 保険) |
 | [`core/jukugo/society/games.toml`](core/jukugo/society/games.toml) | 133 | 4.4 KB | (用途未設定 — ファイル冒頭に `[meta] description = "..."` を追加) |
 | [`core/jukugo/society/specialized.toml`](core/jukugo/society/specialized.toml) | 111 | 6.4 KB | 専門用語 (医学 / 軍事 / 法学 / 経済 / IT / 工学) |
@@ -120,7 +120,7 @@ git に commit されている master HEAD の状態を基準にする。
 | [`core/jukugo/society/fishing.toml`](core/jukugo/society/fishing.toml) | 10 | 669 B | (用途未設定 — ファイル冒頭に `[meta] description = "..."` を追加) |
 | [`core/jukugo/society/politics.toml`](core/jukugo/society/politics.toml) | 10 | 883 B | 政治 / 行政 / 立法 / 司法 / 国際関係 |
 | [`core/jukugo/society/horse_racing.toml`](core/jukugo/society/horse_racing.toml) | 9 | 798 B | (用途未設定 — ファイル冒頭に `[meta] description = "..."` を追加) |
-| **小計** (14 ファイル) | **4,094** | **151 KB** | |
+| **小計** (14 ファイル) | **4,097** | **151 KB** | |
 
 #### 固有名詞
 
@@ -336,7 +336,7 @@ VTuber の名前 (姓・フルネーム、 公式読みベース)
 
 | ファイル | エントリ数 | サイズ | 用途 |
 |---|---:|---:|---|
-| [`core/_inbox.toml`](core/_inbox.toml) | 1,518 | 124 KB | 分類前の一時 inbox (≥2 字 surface、 内容が貯まったら適切な genre dir に振り分ける) |
+| [`core/_inbox.toml`](core/_inbox.toml) | 1,561 | 126 KB | 分類前の一時 inbox (≥2 字 surface、 内容が貯まったら適切な genre dir に振り分ける) |
 
 ### 単漢字 [[kanji]] format
 
@@ -344,7 +344,7 @@ VTuber の名前 (姓・フルネーム、 公式読みベース)
 
 | ファイル | 文字数 | ルール数 | サイズ | 用途 |
 |---|---:|---:|---:|---|
-| [`core/kanji/overrides.toml`](core/kanji/overrides.toml) | 2,796 | 4,541 | 403 KB | 単漢字 default override + 文脈分岐 reading |
+| [`core/kanji/overrides.toml`](core/kanji/overrides.toml) | 2,796 | 4,546 | 404 KB | 単漢字 default override + 文脈分岐 reading |
 
 ### 異体字
 
@@ -423,7 +423,7 @@ QA は **corpus 回帰** (`tests/corpus/should_read.toml` 等の永続スナッ�
 <!-- AUTO-GENERATED:QA:BEGIN -->
 ### Corpus (回帰)
 
-**合計**: should_read 15586 ケース / should_not_read_yet 1 ケース / out_of_scope 0 ケース
+**合計**: should_read 15635 ケース / should_not_read_yet 1 ケース / out_of_scope 0 ケース
 
 | バケット | ファイル | ケース数 |
 |---|---|---:|
@@ -869,7 +869,8 @@ QA は **corpus 回帰** (`tests/corpus/should_read.toml` 等の永続スナッ�
 |  | [`tests/corpus/should_read/probe_weekday_after_date_20261101.toml`](tests/corpus/should_read/probe_weekday_after_date_20261101.toml) | 13 |
 |  | [`tests/corpus/should_read/regression.toml`](tests/corpus/should_read/regression.toml) | 560 |
 |  | [`tests/corpus/should_read/review_20261222.toml`](tests/corpus/should_read/review_20261222.toml) | 4 |
-|  | [`tests/corpus/should_read/sentences.toml`](tests/corpus/should_read/sentences.toml) | 49 |
+|  | [`tests/corpus/should_read/rounds_96_20261222.toml`](tests/corpus/should_read/rounds_96_20261222.toml) | 47 |
+|  | [`tests/corpus/should_read/sentences.toml`](tests/corpus/should_read/sentences.toml) | 51 |
 |  | [`tests/corpus/should_read/touhou.toml`](tests/corpus/should_read/touhou.toml) | 30 |
 |  | [`tests/corpus/should_read/vv_round_20260617.toml`](tests/corpus/should_read/vv_round_20260617.toml) | 359 |
 |  | [`tests/corpus/should_read.toml`](tests/corpus/should_read.toml) | 150 |
