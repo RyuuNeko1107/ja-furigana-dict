@@ -331,3 +331,11 @@ input = "技術者が集まる"
 mode = "hiragana"
 expected = "ぎじゅつしゃがあつまる"
 note = "技術者 jukugo (= ギジュツシャ)"
+
+[[case]]
+input = "レンきゅん"
+expected = "レンきゅん"
+
+[[case]]
+input = "てぃさんアゲハ蝶ながして"
+expected = "てぃさんアゲハちょうながして"
