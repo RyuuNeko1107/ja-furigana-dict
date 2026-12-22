@@ -2604,6 +2604,11 @@ reading = "さか"
 char = "型"
 default = "カタ"
 
+# 壱ノ型 / 弐ノ型 = かた (カタカナ直後の がた より先)
+[[kanji.match]]
+prev_eq = "ノ"
+reading = "カタ"
+
 [[kanji.match]]
 prev_char_type = "漢字"  # 「N 漢字 + 型」 = ガタ 連濁
 reading = "ガタ"
@@ -7236,6 +7241,11 @@ default = "カク"
 char = "回"
 default = "カイ"
 
+# 回ってない = まわ (今回って は 今回 の見出しが勝つ)
+[[kanji.match]]
+next_starts_any = ["ってな"]
+reading = "マワ"
+
 [[kanji]]
 char = "困"
 default = "コン"
@@ -9395,6 +9405,11 @@ default = "トク"
 [[kanji]]
 char = "粗"
 default = "ソ"
+
+# 粗を探す / 粗が目立つ = あら
+[[kanji.match]]
+next_starts_any = ["を"]
+reading = "あら"
 
 [[kanji]]
 char = "細"
@@ -16792,6 +16807,11 @@ reading = "す"
 char = "濃"
 default = "ノウ"
 
+# 濃ーい = こーい
+[[kanji.match]]
+next_starts_any = ["ー"]
+reading = "こ"
+
 [[kanji.match]]
 next_starts_any = ["い", "く", "か", "け", "さ", "そ", "す", "過"]
 reading = "こ"
@@ -17213,6 +17233,11 @@ reading = "おとろ"
 [[kanji]]
 char = "要"
 default = "ヨウ"
+
+# 要チェック = よう (主要チェック は 主要 の見出しが勝つ)
+[[kanji.match]]
+next_starts_any = ["チェック"]
+reading = "ヨウ"
 
 [[kanji.match]]
 next_starts_any = ["る", "ら", "り", "っ", "れ", "ろ"]
