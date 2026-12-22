@@ -12,7 +12,7 @@ ja-furigana lib 用の TOML 辞書 + 校正ルール data repo。
 ```
 core/                — 単語辞書 (entry data、 役割別 sub-dir)
 ├── jukugo/          — 熟語 (6 genre sub-dir: basic / humanities / nature / objects /
-│                      proper / society、 計 57 file)
+│                      proper / society)
 ├── unihan/          — 単漢字 fallback
 ├── kanji/           — [[kanji]] block (default + 文脈 match、 旧 single_overrides 統合先)
 ├── works/           — 作品固有名詞 (anime / game / literature / vtuber)
@@ -32,8 +32,8 @@ rules/               — 校正ルール (data + 動的合成)
 tests/
 └── corpus/
     ├── should_read.toml      — 回帰テスト本体
-    └── should_read/*.toml    — 分野別 / probe 別。 tests/corpus 全体で約 350 file /
-                                約 12,500 case (`grep -r '^\[\[case\]\]' tests/corpus | wc -l`)
+    └── should_read/*.toml    — 分野別 / probe 別。 tests/corpus 全体の件数は下のコマンドで数える
+                                (`grep -r '^\[\[case\]\]' tests/corpus | wc -l`)
 
 tools/
 ├── validate.py               — TOML 構文 + 読み形式 + cross-file 重複検出 (CI gate)
