@@ -1,0 +1,242 @@
+[meta]
+schema_version = "2"
+
+
+# add_entries.py で追加
+
+[[case]]
+input = "表鍵もこの名前にする"
+mode = "hiragana"
+expected = "おもてかぎもこのなまえにする"
+
+[[case]]
+input = "子供舌だと思ってた"
+mode = "hiragana"
+expected = "こどもじただとおもってた"
+
+[[case]]
+input = "もう皇弟とかどうでもいい"
+mode = "hiragana"
+expected = "もうこうていとかどうでもいい"
+
+[[case]]
+input = "雇用主には文句言わない"
+mode = "hiragana"
+expected = "こようぬしにはもんくいわない"
+
+[[case]]
+input = "黒霧のここ空いてます"
+mode = "hiragana"
+expected = "くろきりのここあいてます"
+
+[[case]]
+input = "性癖爆盛ピクチャー"
+mode = "hiragana"
+expected = "せいへきばくもりピクチャー"
+
+[[case]]
+input = "お花摘みに行った方がいい"
+mode = "hiragana"
+expected = "おはなつみにいったほうがいい"
+
+[[case]]
+input = "黒烏龍がいいから"
+mode = "hiragana"
+expected = "くろうーろんがいいから"
+
+[[case]]
+input = "角大師と伝わって安心しました"
+mode = "hiragana"
+expected = "つのだいしとつたわってあんしんしました"
+
+[[case]]
+input = "牛こまを買ったつもり"
+mode = "hiragana"
+expected = "ぎゅうこまをかったつもり"
+
+[[case]]
+input = "かわいすぎて即買いした"
+mode = "hiragana"
+expected = "かわいすぎてそくがいした"
+
+[[case]]
+input = "細けえことはいいんだよ"
+mode = "hiragana"
+expected = "こまけえことはいいんだよ"
+
+[[case]]
+input = "四つ足揃えて座ってる"
+mode = "hiragana"
+expected = "よつあしそろえてすわってる"
+
+[[case]]
+input = "獅子猿の巣へ"
+mode = "hiragana"
+expected = "ししざるのすへ"
+
+[[case]]
+input = "前前前世から向いてない"
+mode = "hiragana"
+expected = "ぜんぜんぜんせからむいてない"
+
+[[case]]
+input = "名乗って幾余年"
+mode = "hiragana"
+expected = "なのっていくよねん"
+
+[[case]]
+input = "暫く潜ります"
+mode = "hiragana"
+expected = "しばらくもぐります"
+
+[[case]]
+input = "お前唇カサカサならんの"
+mode = "hiragana"
+expected = "おまえくちびるカサカサならんの"
+
+[[case]]
+input = "気持ち悪りぃ"
+mode = "hiragana"
+expected = "きもちわりぃ"
+
+[[case]]
+input = "冬籠りインコ"
+mode = "hiragana"
+expected = "ふゆごもりインコ"
+
+[[case]]
+input = "分かり易過ぎるぞ"
+mode = "hiragana"
+expected = "わかりやすすぎるぞ"
+
+[[case]]
+input = "八岐みたいな自然神"
+mode = "hiragana"
+expected = "やまたみたいなしぜんしん"
+
+[[case]]
+input = "糞詰まりを排除する"
+mode = "hiragana"
+expected = "くそづまりをはいじょする"
+
+[[case]]
+input = "基本的薬箱やしな"
+mode = "hiragana"
+expected = "きほんてきくすりばこやしな"
+
+[[case]]
+input = "ロキに懐きすぎだ"
+mode = "hiragana"
+expected = "ロキになつきすぎだ"
+
+[[case]]
+input = "腰がだる重痛くなる"
+mode = "hiragana"
+expected = "こしがだるおもいたくなる"
+
+[[case]]
+input = "一緒に温まろう"
+mode = "hiragana"
+expected = "いっしょにあたたまろう"
+
+[[case]]
+input = "光の礫も挑戦を感じた"
+mode = "hiragana"
+expected = "ひかりのつぶてもちょうせんをかんじた"
+
+[[case]]
+input = "根尾谷の淡墨桜"
+mode = "hiragana"
+expected = "ねおだにのうすずみざくら"
+
+[[case]]
+input = "リバース後追いです"
+mode = "hiragana"
+expected = "リバースあとおいです"
+
+[[case]]
+input = "全部兄上が"
+mode = "hiragana"
+expected = "ぜんぶあにうえが"
+
+[[case]]
+input = "ポスカの要チェックやで"
+mode = "hiragana"
+expected = "ポスカのようチェックやで"
+
+[[case]]
+input = "カメラ回ってないとこで"
+mode = "hiragana"
+expected = "カメラまわってないとこで"
+
+[[case]]
+input = "描き終わって見えてくる粗を直す"
+mode = "hiragana"
+expected = "えがきおわってみえてくるあらをなおす"
+
+[[case]]
+input = "濃ーいお茶"
+mode = "hiragana"
+expected = "こーいおちゃ"
+
+# 第96回 続き: 件数 3〜4 の組
+
+[[case]]
+input = "徒町小鈴ちゃんかわいい"
+mode = "hiragana"
+expected = "かちまちこすずちゃんかわいい"
+
+[[case]]
+input = "茉莉花官吏伝の新刊を読んだ"
+mode = "hiragana"
+expected = "まりかかんりでんのしんかんをよんだ"
+
+[[case]]
+input = "四六時中ずっと考えてる"
+mode = "hiragana"
+expected = "しろくじちゅうずっとかんがえてる"
+
+[[case]]
+input = "感情をぶっ放さずにいられない"
+mode = "hiragana"
+expected = "かんじょうをぶっぱなさずにいられない"
+
+[[case]]
+input = "優しかったり、厳しかったりする"
+mode = "hiragana"
+expected = "やさしかったり、きびしかったりする"
+
+[[case]]
+input = "明日舞洲行くか"
+mode = "hiragana"
+expected = "あしたまいしまいくか"
+
+[[case]]
+input = "顕仁親王の話"
+mode = "hiragana"
+expected = "あきひとしんのうのはなし"
+
+[[case]]
+input = "綴理先輩がかわいい"
+mode = "hiragana"
+expected = "つづりせんぱいがかわいい"
+
+[[case]]
+input = "ゴミ箱を漁れたらいいな"
+mode = "hiragana"
+expected = "ごみばこをあされたらいいな"
+
+[[case]]
+input = "大根の擦りおろしを入れる"
+mode = "hiragana"
+expected = "だいこんのすりおろしをいれる"
+
+[[case]]
+input = "椛さん、こんばんは"
+mode = "hiragana"
+expected = "もみじさん、こんばんは"
+
+[[case]]
+input = "本編の燈哉さんが好き"
+mode = "hiragana"
+expected = "ほんぺんのとうやさんがすき"
