@@ -1,0 +1,24 @@
+[meta]
+schema_version = "2"
+
+# 2026-12-22 レビュー: 時の語 + 米 / 露 は国名の略字にしない
+
+[[case]]
+input = "今日米を買った"
+mode = "hiragana"
+expected = "きょうこめをかった"
+
+[[case]]
+input = "昨日米を炊いた"
+mode = "hiragana"
+expected = "きのうこめをたいた"
+
+[[case]]
+input = "日米の関係"
+mode = "hiragana"
+expected = "にちべいのかんけい"
+
+[[case]]
+input = "米軍の基地"
+mode = "hiragana"
+expected = "べいぐんのきち"

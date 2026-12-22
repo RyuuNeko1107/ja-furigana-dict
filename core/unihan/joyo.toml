@@ -1,4 +1,4 @@
-# 常用漢字 2,136 字 (文化庁 2010-11-30 改訂、 内閣告示) — 利用頻度高、 default reading review 対象
+# 常用漢字のうち [[kanji]] block (core/kanji/) に移していない字の default reading
 #
 # このファイルは tools/classify_unihan.py で水準別自動分類された後、
 # tools/fill_missing_unihan.py で seed list の欠落分が KANJIDIC reading で補完された。
@@ -7,7 +7,7 @@
 [meta]
 schema_version = "2"
 role = "unihan"
-description = "常用漢字 2,136 字 (文化庁 2010-11-30 改訂、 内閣告示) — 利用頻度高、 default reading review 対象"
+description = "常用漢字のうち [[kanji]] block に移していない字の default reading"
 
 [entries]
 # 一 は core/kanji/overrides.toml の [[kanji]] block に移行
