@@ -94,7 +94,7 @@ jobs:
       # 版を上げる時はここと cache の key を一緒に変える
       - name: furigana CLI の cache
         id: cli
-        uses: actions/cache@v4
+        uses: actions/cache@0057852bfaa89a56745cba8c7296529d2fc39830 # v4
         with:
           path: ~/furigana-cli
           key: furigana-cli-0.6.9-${{ runner.os }}
