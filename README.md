@@ -26,7 +26,7 @@
 
 ```
 core/
-├── jukugo/<genre>/   ← 熟語・固有名詞 (basic / humanities / nature / objects / proper / society の 6 genre、 47 ファイル)
+├── jukugo/<genre>/   ← 熟語・固有名詞 (basic / humanities / nature / objects / proper / society の 6 genre)
 ├── works/            ← 作品単位の固有名詞・造語 (anime / game / literature / vtuber、 例: works/game/touhou.toml)
 ├── loanwords/        ← 外来語 (英字 surface、 例: loanwords/it.toml / english.toml)。 1 file に 3 つの table:
 │                       `[entries]` 英字 → カタカナ / `[digits]` 英字語 + 数字の読み方 (Windows11 など) /

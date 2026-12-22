@@ -1,0 +1,245 @@
+[meta]
+schema_version = "2"
+
+
+# add_entries.py で追加
+
+[[case]]
+input = "昨夜は星芒祭だった"
+mode = "hiragana"
+expected = "さくやはせいぼうさいだった"
+
+[[case]]
+input = "表紙描き直して発狂してるよ"
+mode = "hiragana"
+expected = "ひょうしかきなおしてはっきょうしてるよ"
+
+[[case]]
+input = "描き直そうと思ったけどやめた"
+mode = "hiragana"
+expected = "かきなおそうとおもったけどやめた"
+
+[[case]]
+input = "また描き直さないと"
+mode = "hiragana"
+expected = "またかきなおさないと"
+
+[[case]]
+input = "もう描き直せない"
+mode = "hiragana"
+expected = "もうかきなおせない"
+
+[[case]]
+input = "今日は晴のち雨"
+mode = "hiragana"
+expected = "きょうははれのちあめ"
+
+[[case]]
+input = "明日は晴時々曇り"
+mode = "hiragana"
+expected = "あしたははれときどきくもり"
+
+[[case]]
+input = "日曜日雪予報やめれー"
+mode = "hiragana"
+expected = "にちようびゆきよほうやめれー"
+
+[[case]]
+input = "グラサンおかゆんの強者感"
+mode = "hiragana"
+expected = "グラサンおかゆんのきょうしゃかん"
+
+[[case]]
+input = "歪みすぎだろ"
+mode = "hiragana"
+expected = "ゆがみすぎだろ"
+
+[[case]]
+input = "性癖が歪みまくり"
+mode = "hiragana"
+expected = "せいへきがゆがみまくり"
+
+[[case]]
+input = "昼は唐揚げ丼"
+mode = "hiragana"
+expected = "ひるはからあげどん"
+
+[[case]]
+input = "昼はから揚げ丼"
+mode = "hiragana"
+expected = "ひるはからあげどん"
+
+[[case]]
+input = "ガチャのたびに見る度"
+mode = "hiragana"
+expected = "ガチャのたびにみるたび"
+
+[[case]]
+input = "限界豚しゃぶでした"
+mode = "hiragana"
+expected = "げんかいぶたしゃぶでした"
+
+[[case]]
+input = "丈みじかっ"
+mode = "hiragana"
+expected = "たけみじかっ"
+
+[[case]]
+input = "丈が短いね"
+mode = "hiragana"
+expected = "たけがみじかいね"
+
+[[case]]
+input = "交通安全の辻立ちから帰宅"
+mode = "hiragana"
+expected = "こうつうあんぜんのつじだちからきたく"
+
+[[case]]
+input = "甘じょっぱくて美味しい"
+mode = "hiragana"
+expected = "あまじょっぱくておいしい"
+
+[[case]]
+input = "鯛塩そばを食べた"
+mode = "hiragana"
+expected = "たいしおそばをたべた"
+
+[[case]]
+input = "裏筋がすごい"
+mode = "hiragana"
+expected = "うらすじがすごい"
+
+[[case]]
+input = "この無惨様を抱き寄せた後"
+mode = "hiragana"
+expected = "このむざんさまをだきよせたあと"
+
+[[case]]
+input = "食事係を務める夫曰く"
+mode = "hiragana"
+expected = "しょくじがかりをつとめるおっといわく"
+
+[[case]]
+input = "これ私の主業務じゃない"
+mode = "hiragana"
+expected = "これわたしのしゅぎょうむじゃない"
+
+[[case]]
+input = "三口くらいで終了"
+mode = "hiragana"
+expected = "みくちくらいでしゅうりょう"
+
+[[case]]
+input = "虫避けと鳥避け"
+mode = "hiragana"
+expected = "むしよけととりよけ"
+
+[[case]]
+input = "庭の鳥避けネット"
+mode = "hiragana"
+expected = "にわのとりよけネット"
+
+[[case]]
+input = "魔避けのお守り"
+mode = "hiragana"
+expected = "まよけのおまもり"
+
+[[case]]
+input = "少年が挿れたんかな"
+mode = "hiragana"
+expected = "しょうねんがいれたんかな"
+
+[[case]]
+input = "薄らと分かってきた"
+mode = "hiragana"
+expected = "うっすらとわかってきた"
+
+[[case]]
+input = "理由が薄ら分かってしまった"
+mode = "hiragana"
+expected = "りゆうがうっすらわかってしまった"
+
+[[case]]
+input = "マジで強えな"
+mode = "hiragana"
+expected = "マジでつええな"
+
+[[case]]
+input = "マジで強えよな"
+mode = "hiragana"
+expected = "マジでつええよな"
+
+[[case]]
+input = "あいつ強えわ"
+mode = "hiragana"
+expected = "あいつつええわ"
+
+[[case]]
+input = "勇者一行が来た"
+mode = "hiragana"
+expected = "ゆうしゃいっこうがきた"
+
+[[case]]
+input = "勇者の一行"
+mode = "hiragana"
+expected = "ゆうしゃのいっこう"
+
+[[case]]
+input = "戦槌の見た目"
+mode = "hiragana"
+expected = "せんついのみため"
+
+[[case]]
+input = "兼業米農家の長男"
+mode = "hiragana"
+expected = "けんぎょうこめのうかのちょうなん"
+
+[[case]]
+input = "呼び出し音が鳴る"
+mode = "hiragana"
+expected = "よびだしおんがなる"
+
+[[case]]
+input = "お前脚の筋肉えぐいな"
+mode = "hiragana"
+expected = "おまえあしのきんにくえぐいな"
+
+[[case]]
+input = "筋肉痛まだ取れない"
+mode = "hiragana"
+expected = "きんにくつうまだとれない"
+
+[[case]]
+input = "新海監督の最新作気になる"
+mode = "hiragana"
+expected = "しんかいかんとくのさいしんさくきになる"
+
+[[case]]
+input = "ナンバー基本左じゃない"
+mode = "hiragana"
+expected = "ナンバーきほんひだりじゃない"
+
+[[case]]
+input = "静香姉さま良いキャラしてる"
+mode = "hiragana"
+expected = "しずかねえさまよいキャラしてる"
+
+[[case]]
+input = "マイコーは元犬なだけ"
+mode = "hiragana"
+expected = "マイコーはもといぬなだけ"
+
+[[case]]
+input = "司先生おはよう"
+mode = "hiragana"
+expected = "つかさせんせいおはよう"
+
+[[case]]
+input = "血が通っている"
+mode = "hiragana"
+expected = "ちがかよっている"
+
+[[case]]
+input = "血の通った政治"
+mode = "hiragana"
+expected = "ちのかよったせいじ"

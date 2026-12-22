@@ -1,0 +1,170 @@
+[meta]
+schema_version = "2"
+
+
+# add_entries.py で追加
+
+[[case]]
+input = "雷装と純どっちがすごい"
+mode = "hiragana"
+expected = "らいそうとじゅんどっちがすごい"
+
+[[case]]
+input = "葉っぱ型のチョコ"
+mode = "hiragana"
+expected = "はっぱがたのチョコ"
+
+[[case]]
+input = "ヘンテコな武器使いやがって"
+mode = "hiragana"
+expected = "ヘンテコなぶきつかいやがって"
+
+[[case]]
+input = "幸も不幸もあなた次第"
+mode = "hiragana"
+expected = "こうもふこうもあなたしだい"
+
+[[case]]
+input = "耳心地のいい曲"
+mode = "hiragana"
+expected = "みみごこちのいいきょく"
+
+[[case]]
+input = "単純に高けーのよ"
+mode = "hiragana"
+expected = "たんじゅんにたけーのよ"
+
+[[case]]
+input = "子猿が落ちる動画"
+mode = "hiragana"
+expected = "こざるがおちるどうが"
+
+[[case]]
+input = "猿腕だと大変"
+mode = "hiragana"
+expected = "さるうでだとたいへん"
+
+[[case]]
+input = "戻ってきたら問正せ"
+mode = "hiragana"
+expected = "もどってきたらといただせ"
+
+[[case]]
+input = "前髪重ためがいい"
+mode = "hiragana"
+expected = "まえがみおもためがいい"
+
+[[case]]
+input = "抜け駆けは禁止"
+mode = "hiragana"
+expected = "ぬけがけはきんし"
+
+[[case]]
+input = "ベタ褒めされて気持ちいい"
+mode = "hiragana"
+expected = "べたぼめされてきもちいい"
+
+[[case]]
+input = "うう寒、冬だね"
+mode = "hiragana"
+expected = "ううさむ、ふゆだね"
+
+[[case]]
+input = "語り口調が好き"
+mode = "hiragana"
+expected = "かたりくちょうがすき"
+
+[[case]]
+input = "生いわし刺しと唐揚げ"
+mode = "hiragana"
+expected = "なまいわしざしとからあげ"
+
+[[case]]
+input = "飢えた仔羊"
+mode = "hiragana"
+expected = "うえたこひつじ"
+
+[[case]]
+input = "画質がいいから近めでも耐える"
+mode = "hiragana"
+expected = "がしつがいいからちかめでもたえる"
+
+[[case]]
+input = "なんかの折にしてた"
+mode = "hiragana"
+expected = "なんかのおりにしてた"
+
+[[case]]
+input = "その臭い口を閉じろ"
+mode = "hiragana"
+expected = "そのくさいくちをとじろ"
+
+[[case]]
+input = "子熊がかわいい"
+mode = "hiragana"
+expected = "こぐまがかわいい"
+
+[[case]]
+input = "どんな編み地になるんだろう"
+mode = "hiragana"
+expected = "どんなあみじになるんだろう"
+
+[[case]]
+input = "濡れた金属床に映る"
+mode = "hiragana"
+expected = "ぬれたきんぞくゆかにうつる"
+
+[[case]]
+input = "支払いは事前払い"
+mode = "hiragana"
+expected = "しはらいはじぜんばらい"
+
+[[case]]
+input = "粉吹きジジイ"
+mode = "hiragana"
+expected = "こふきジジイ"
+
+[[case]]
+input = "されてたら怖えが"
+mode = "hiragana"
+expected = "されてたらこええが"
+
+[[case]]
+input = "いじめがいのあるし甲斐がある"
+mode = "hiragana"
+expected = "いじめがいのあるしがいがある"
+
+[[case]]
+input = "服早よ乾け"
+mode = "hiragana"
+expected = "ふくはよかわけ"
+
+[[case]]
+input = "途端に粗に気づく"
+mode = "hiragana"
+expected = "とたんにあらにきづく"
+
+[[case]]
+input = "薄汚え酒を飲み干す"
+mode = "hiragana"
+expected = "うすぎたねえさけをのみほす"
+
+[[case]]
+input = "部屋が一生温まらない"
+mode = "hiragana"
+expected = "へやがいっしょうあたたまらない"
+
+[[case]]
+input = "フブさん温まってるな"
+mode = "hiragana"
+expected = "フブさんあたたまってるな"
+
+[[case]]
+input = "偶にはいいね"
+mode = "hiragana"
+expected = "たまにはいいね"
+
+[[case]]
+input = "郷に入っては郷に従わねば"
+mode = "hiragana"
+expected = "ごうにはいってはごうにしたがわねば"

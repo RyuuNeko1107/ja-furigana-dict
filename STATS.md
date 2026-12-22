@@ -27,11 +27,11 @@ git に commit されている master HEAD の状態を基準にする。
 | [**熟語**](#熟語) (`core/jukugo/*`、手動 PR メンテ) | **53,012** | **2.08 MB** |
 | [**作品造語**](#作品造語) (`core/works/*`、作品単位 1 ファイル) | **1,706** | **133 KB** |
 | [**外来語**](#外来語) (`core/loanwords/*`、IT 用語等の英字 surface) | **3,717** | **102 KB** |
-| [**分類前 inbox**](#分類前-inbox) (`core/_inbox.toml`、 後で振り分ける一時置き場) | **1,439** | **120 KB** |
-| [**単漢字 [[kanji]] format**](#単漢字-kanji-format) (`core/kanji/*`、 default + 文脈分岐 reading) | **2,796** | **402 KB** |
+| [**分類前 inbox**](#分類前-inbox) (`core/_inbox.toml`、 後で振り分ける一時置き場) | **1,518** | **124 KB** |
+| [**単漢字 [[kanji]] format**](#単漢字-kanji-format) (`core/kanji/*`、 default + 文脈分岐 reading) | **2,796** | **403 KB** |
 | [**異体字**](#異体字) (`rules/compat.toml`) | **436** | **6.1 KB** |
 | [**エンジンルール**](#エンジンルール) (`rules/`) | **1,119** | **84 KB** |
-| **合計** | **104,879** | **3.62 MB** |
+| **合計** | **104,958** | **3.62 MB** |
 <!-- AUTO-GENERATED:SUMMARY:END -->
 
 ## 内訳
@@ -45,7 +45,7 @@ git に commit されている master HEAD の状態を基準にする。
 
 | ファイル | エントリ数 | サイズ | 用途 |
 |---|---:|---:|---|
-| [`core/unihan/joyo.toml`](core/unihan/joyo.toml) | 9 | 1018 B | 常用漢字 2,136 字 (文化庁 2010-11-30 改訂、 内閣告示) — 利用頻度高、 default reading review 対象 |
+| [`core/unihan/joyo.toml`](core/unihan/joyo.toml) | 9 | 978 B | 常用漢字のうち [[kanji]] block に移していない字の default reading |
 | [`core/unihan/jinmeiyou.toml`](core/unihan/jinmeiyou.toml) | 0 | 185 B | 人名用漢字 (法務省、 子の名に使用可、 常用と重複する 128 字を除外した残り 855 字) |
 | [`core/unihan/jis_basic.toml`](core/unihan/jis_basic.toml) | 13,017 | 228 KB | JIS 基本 (CJK Basic Block U+4E00-U+9FFF のうち常用 / 人名用以外、 概ね JIS X 0208 第1+第2水準カバー) |
 | [`core/unihan/jis_supplement.toml`](core/unihan/jis_supplement.toml) | 4,825 | 83 KB | JIS 補助 (CJK Extension A + Compatibility Ideographs、 概ね JIS X 0213 第3+第4水準カバー) |
@@ -336,7 +336,7 @@ VTuber の名前 (姓・フルネーム、 公式読みベース)
 
 | ファイル | エントリ数 | サイズ | 用途 |
 |---|---:|---:|---|
-| [`core/_inbox.toml`](core/_inbox.toml) | 1,439 | 120 KB | 分類前の一時 inbox (≥2 字 surface、 内容が貯まったら適切な genre dir に振り分ける) |
+| [`core/_inbox.toml`](core/_inbox.toml) | 1,518 | 124 KB | 分類前の一時 inbox (≥2 字 surface、 内容が貯まったら適切な genre dir に振り分ける) |
 
 ### 単漢字 [[kanji]] format
 
@@ -344,7 +344,7 @@ VTuber の名前 (姓・フルネーム、 公式読みベース)
 
 | ファイル | 文字数 | ルール数 | サイズ | 用途 |
 |---|---:|---:|---:|---|
-| [`core/kanji/overrides.toml`](core/kanji/overrides.toml) | 2,796 | 4,535 | 402 KB | 単漢字 default override + 文脈分岐 reading |
+| [`core/kanji/overrides.toml`](core/kanji/overrides.toml) | 2,796 | 4,541 | 403 KB | 単漢字 default override + 文脈分岐 reading |
 
 ### 異体字
 
@@ -423,7 +423,7 @@ QA は **corpus 回帰** (`tests/corpus/should_read.toml` 等の永続スナッ�
 <!-- AUTO-GENERATED:QA:BEGIN -->
 ### Corpus (回帰)
 
-**合計**: should_read 15501 ケース / should_not_read_yet 1 ケース / out_of_scope 0 ケース
+**合計**: should_read 15586 ケース / should_not_read_yet 1 ケース / out_of_scope 0 ケース
 
 | バケット | ファイル | ケース数 |
 |---|---|---:|
@@ -443,6 +443,8 @@ QA は **corpus 回帰** (`tests/corpus/should_read.toml` 等の永続スナッ�
 |  | [`tests/corpus/should_read/ctx_sense3_20261014.toml`](tests/corpus/should_read/ctx_sense3_20261014.toml) | 244 |
 |  | [`tests/corpus/should_read/ctx_sense_20261014.toml`](tests/corpus/should_read/ctx_sense_20261014.toml) | 95 |
 |  | [`tests/corpus/should_read/ctx_verbs_people_20261014.toml`](tests/corpus/should_read/ctx_verbs_people_20261014.toml) | 117 |
+|  | [`tests/corpus/should_read/daily_judge_20261222.toml`](tests/corpus/should_read/daily_judge_20261222.toml) | 48 |
+|  | [`tests/corpus/should_read/daily_judge_20261222b.toml`](tests/corpus/should_read/daily_judge_20261222b.toml) | 33 |
 |  | [`tests/corpus/should_read/dict_chu_20260918.toml`](tests/corpus/should_read/dict_chu_20260918.toml) | 11 |
 |  | [`tests/corpus/should_read/dict_split_guard_20260918.toml`](tests/corpus/should_read/dict_split_guard_20260918.toml) | 63 |
 |  | [`tests/corpus/should_read/extended.toml`](tests/corpus/should_read/extended.toml) | 94 |
@@ -866,6 +868,7 @@ QA は **corpus 回帰** (`tests/corpus/should_read.toml` 等の永続スナッ�
 |  | [`tests/corpus/should_read/probe_tenpo_me_20261102.toml`](tests/corpus/should_read/probe_tenpo_me_20261102.toml) | 8 |
 |  | [`tests/corpus/should_read/probe_weekday_after_date_20261101.toml`](tests/corpus/should_read/probe_weekday_after_date_20261101.toml) | 13 |
 |  | [`tests/corpus/should_read/regression.toml`](tests/corpus/should_read/regression.toml) | 560 |
+|  | [`tests/corpus/should_read/review_20261222.toml`](tests/corpus/should_read/review_20261222.toml) | 4 |
 |  | [`tests/corpus/should_read/sentences.toml`](tests/corpus/should_read/sentences.toml) | 49 |
 |  | [`tests/corpus/should_read/touhou.toml`](tests/corpus/should_read/touhou.toml) | 30 |
 |  | [`tests/corpus/should_read/vv_round_20260617.toml`](tests/corpus/should_read/vv_round_20260617.toml) | 359 |
