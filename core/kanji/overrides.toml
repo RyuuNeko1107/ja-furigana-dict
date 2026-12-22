@@ -9050,6 +9050,11 @@ reading = "えら"
 char = "偶"
 default = "グウ"
 
+# 偶には / 偶にしか = たま (2026-12-22)
+[[kanji.match]]
+next_starts_any = ["に"]
+reading = "たま"
+
 [[kanji.match]]
 next_eq = "に"
 reading = "たま"
@@ -11601,6 +11606,13 @@ default = "キョウ"
 
 # 「遜」 default 「ソン」 (= 謙遜/不遜)。
 # unihan default 「へりくだる」 は動詞、 「謙」 が動詞 dominant
+
+# 郷に入れば郷に従え = ごう (2026-12-22)
+[[kanji.match]]
+next_eq = "に"
+next2_starts_any = ["入", "従"]
+reading = "ゴウ"
+
 [[kanji]]
 char = "遜"
 default = "ソン"
