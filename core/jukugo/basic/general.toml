@@ -7192,6 +7192,11 @@ next2_starts_any = ["暮", "生", "続", "営"]
 [entries."十分"]
 reading = "ジュウブン"
 
+# 十分間に合う = じゅうぶん まにあう
+[[entries."十分".match]]
+reading = "ジュウブン"
+input_contains_any = ["十分間に合"]
+
 # あと十分 / 約十分 / たった十分 = 10 分 (ジュップン)
 [[entries."十分".match]]
 reading = "ジュップン"

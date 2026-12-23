@@ -175,3 +175,13 @@ expected = "はなたばかんがある"
 input = "晃牙.一彩.鉄虎"
 mode = "hiragana"
 expected = "こうが.ひいろ.てとら"
+
+[[case]]
+input = "ソレで十分間に合ってる"
+mode = "hiragana"
+expected = "ソレでじゅうぶんまにあってる"
+
+[[case]]
+input = "十分間待ってください"
+mode = "hiragana"
+expected = "じゅっぷんかんまってください"
