@@ -1,0 +1,70 @@
+[meta]
+schema_version = "2"
+
+
+# 第97回
+
+[[case]]
+input = "普通の風邪なのが幸いか。"
+mode = "hiragana"
+expected = "ふつうのかぜなのがさいわいか。"
+
+[[case]]
+input = "わしはジャーファルの元夢女です"
+mode = "hiragana"
+expected = "わしはジャーファルのもとゆめおんなです"
+
+[[case]]
+input = "うおおおお表紙入稿した"
+mode = "hiragana"
+expected = "うおおおおひょうしにゅうこうした"
+
+[[case]]
+input = "あまりにも表情が乏しかった"
+mode = "hiragana"
+expected = "あまりにもひょうじょうがとぼしかった"
+
+[[case]]
+input = "擦ったもんだの末に決まった"
+mode = "hiragana"
+expected = "すったもんだのすえにきまった"
+
+[[case]]
+input = "左心不全と診断された"
+mode = "hiragana"
+expected = "さしんふぜんとしんだんされた"
+
+[[case]]
+input = "右心不全もきっついで"
+mode = "hiragana"
+expected = "うしんふぜんもきっついで"
+
+[[case]]
+input = "側湾症とか聞いた"
+mode = "hiragana"
+expected = "そくわんしょうとかきいた"
+
+[[case]]
+input = "隣から弾む声聞こゆ"
+mode = "hiragana"
+expected = "となりからはずむこえきこゆ"
+
+[[case]]
+input = "怒りの鮫島克駿チャレンジ"
+mode = "hiragana"
+expected = "いかりのさめじまかつまチャレンジ"
+
+[[case]]
+input = "中村悠平にモノマネさせろ"
+mode = "hiragana"
+expected = "なかむらゆうへいにモノマネさせろ"
+
+[[case]]
+input = "夢女子向けの作品"
+mode = "hiragana"
+expected = "ゆめじょしむけのさくひん"
+
+[[case]]
+input = "壁に擦っちゃうな"
+mode = "hiragana"
+expected = "かべにこすっちゃうな"
