@@ -12,7 +12,7 @@ expected = "ふつうのかぜなのがさいわいか。"
 [[case]]
 input = "わしはジャーファルの元夢女です"
 mode = "hiragana"
-expected = "わしはジャーファルのもとゆめおんなです"
+expected = "わしはジャーファルのもとゆめじょです"
 
 [[case]]
 input = "うおおおお表紙入稿した"
