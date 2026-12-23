@@ -170,3 +170,8 @@ expected = "しょうぞくかんがある"
 input = "花束感がある"
 mode = "hiragana"
 expected = "はなたばかんがある"
+
+[[case]]
+input = "晃牙.一彩.鉄虎"
+mode = "hiragana"
+expected = "こうが.ひいろ.てとら"
