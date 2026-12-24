@@ -57,6 +57,10 @@ jobs:
           echo "tag=$TAG" >> "$GITHUB_OUTPUT"
           echo "Resolved tag: $TAG"
 
+      # 壊れた辞書を配らないように、 package の前に検証する
+      - name: validate.py
+        run: python3 tools/validate.py
+
       - name: tar.gz パッケージング
         run: |
           TAG="${{ steps.tag.outputs.tag }}"

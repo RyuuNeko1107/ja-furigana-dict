@@ -79,6 +79,41 @@ jobs:
         # -ii = MEDIUM 以上を fail 対象に、 -ll = LOW 以上 confidence を表示。
         run: bandit -r tools/ -ii -ll
 
+  regression:
+    name: 回帰テスト (corpus + inline test)
+    if: "!contains(github.event.head_commit.message, '[skip stats]')"
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+
+      - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1 # v6
+        with:
+          python-version: '3.11'
+
+      # lib の版は固定する (新しい版で読みが変わっても、 辞書の PR が勝手に落ちないように)。
+      # 版を上げる時はここと cache の key を一緒に変える
+      - name: furigana CLI の cache
+        id: cli
+        uses: actions/cache@0057852bfaa89a56745cba8c7296529d2fc39830 # v4
+        with:
+          path: ~/furigana-cli
+          key: furigana-cli-0.6.9-${{ runner.os }}
+
+      - name: furigana CLI を install
+        if: steps.cli.outputs.cache-hit != 'true'
+        run: cargo install ja-furigana-cli --version 0.6.9 --locked --root ~/furigana-cli
+
+      - name: 辞書を data/ の形に並べる
+        run: |
+          mkdir -p data-staging/data
+          cp -r core/* rules/* data-staging/data/
+
+      - name: corpus
+        run: python3 tools/run_corpus.py --binary ~/furigana-cli/bin/furigana --data-dir "$PWD/data-staging"
+
+      - name: inline test
+        run: python3 tools/test_inline_rules.py --binary ~/furigana-cli/bin/furigana --data-dir "$PWD/data-staging"
+
   test-append-only:
     name: Inline test append-only 検査
     # pull_request だけでなく workflow_dispatch / push でも走らせて、 regen-stats.yml

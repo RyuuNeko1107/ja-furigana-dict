@@ -940,7 +940,7 @@ description = "分類前の一時 inbox (≥2 字 surface、 内容が貯まっ�
 reading = "オンタケサン"
 
 [[entries."御岳山".match]]
-input_contains_any = ["青梅", "奥多摩", "武蔵御岳", "武蔵御嶽", "御岳渓谷", "御岳神社", "ケーブルカー", "高尾山"]
+input_contains_any = ["青梅", "奥多摩", "武蔵御岳", "武蔵御岳", "御岳渓谷", "御岳神社", "ケーブルカー", "高尾山"]
 reading = "ミタケサン"
 
 # ★2026-09-25 Tatoeba: 関心を抱いて = いだいて (抱く=だく は既定のまま)
@@ -1031,7 +1031,7 @@ reading = "コウエン"
 reading = "ヤマト"
 
 [[entries."大和".match]]
-next_starts_any = ["ハウス", "証券", "総研", "リース", "ネクスト", "紡", "製罐"]
+next_starts_any = ["ハウス", "証券", "総研", "リース", "ネクスト", "紡", "製缶"]
 reading = "ダイワ"
 
 # ★2026-09-25 Wikipedia: 北方 = ほっぽう (駅北方 / 北方領土)、 北方謙三 だけ きたかた
@@ -4126,7 +4126,7 @@ reading = "ぬのきれ"
 reading = "レイジツ"
 
 [[entries."麗日".match]]
-input_contains_any = ["緑谷", "爆豪", "轟", "ホークス", "相澤", "上鳴", "芦戸", "切島", "八百万", "蛙吹", "峰田", "飯田", "心操", "瀬呂", "ヒロアカ", "お茶子"]
+input_contains_any = ["緑谷", "爆豪", "轟", "ホークス", "相沢", "上鳴", "芦戸", "切島", "八百万", "蛙吹", "峰田", "飯田", "心操", "瀬呂", "ヒロアカ", "お茶子"]
 reading = "ウララカ"
 
 # 2026-10-13 実コメント 300 行の点検: 2枠目=わくめ / お兄さん方=がた / 小中高=しょうちゅうこう
@@ -5396,3 +5396,377 @@ reading = "ウキショヒタカ"
 
 [entries."小滝望"]
 reading = "コタキノゾム"
+
+# add_entries.py で追加
+
+[entries."星芒祭"]
+reading = "セイボウサイ"
+
+[entries."描き直し"]
+reading = "カキナオシ"
+
+[entries."描き直そ"]
+reading = "カキナオソ"
+
+[entries."描き直さ"]
+reading = "カキナオサ"
+
+[entries."描き直せ"]
+reading = "カキナオセ"
+
+[entries."晴のち"]
+reading = "ハレノチ"
+
+[entries."晴時々"]
+reading = "ハレトキドキ"
+
+[entries."雪予報"]
+reading = "ユキヨホウ"
+
+[entries."強者感"]
+reading = "キョウシャカン"
+
+[entries."歪みすぎ"]
+reading = "ユガミスギ"
+
+[entries."歪みまくり"]
+reading = "ユガミマクリ"
+
+[entries."唐揚げ丼"]
+reading = "カラアゲドン"
+
+[entries."から揚げ丼"]
+reading = "カラアゲドン"
+
+[entries."見る度"]
+reading = "ミルタビ"
+
+[entries."豚しゃぶ"]
+reading = "ブタシャブ"
+
+[entries."丈みじか"]
+reading = "タケミジカ"
+
+[entries."丈が短"]
+reading = "タケガミジカ"
+
+[entries."辻立ち"]
+reading = "ツジダチ"
+
+[entries."甘じょっぱ"]
+reading = "アマジョッパ"
+
+[entries."鯛塩"]
+reading = "タイシオ"
+
+[entries."裏筋"]
+reading = "ウラスジ"
+
+[entries."抱き寄せ"]
+reading = "ダキヨセ"
+
+[entries."夫曰く"]
+reading = "オットイワク"
+
+[entries."主業務"]
+reading = "シュギョウム"
+
+[entries."三口くらい"]
+reading = "ミクチクライ"
+
+[entries."虫避け"]
+reading = "ムシヨケ"
+
+[entries."鳥避け"]
+reading = "トリヨケ"
+
+[entries."魔避け"]
+reading = "マヨケ"
+
+[entries."挿れ"]
+reading = "イレ"
+
+[entries."薄らと"]
+reading = "ウッスラト"
+
+[entries."薄ら分か"]
+reading = "ウッスラワカ"
+
+[entries."強えな"]
+reading = "ツエエナ"
+
+[entries."強えよ"]
+reading = "ツエエヨ"
+
+[entries."強えわ"]
+reading = "ツエエワ"
+
+[entries."勇者一行"]
+reading = "ユウシャイッコウ"
+
+[entries."勇者の一行"]
+reading = "ユウシャノイッコウ"
+
+[entries."戦槌"]
+reading = "センツイ"
+
+[entries."米農家"]
+reading = "コメノウカ"
+
+[entries."呼び出し音"]
+reading = "ヨビダシオン"
+
+[entries."お前脚"]
+reading = "オマエアシ"
+
+[entries."筋肉痛"]
+reading = "キンニクツウ"
+
+[entries."最新作"]
+reading = "サイシンサク"
+
+[entries."基本左"]
+reading = "キホンヒダリ"
+
+[entries."姉さま"]
+reading = "ネエサマ"
+
+[entries."元犬"]
+reading = "モトイヌ"
+
+[entries."司先生"]
+reading = "ツカサセンセイ"
+
+[entries."血が通"]
+reading = "チガカヨ"
+
+[entries."血の通"]
+reading = "チノカヨ"
+
+# add_entries.py で追加
+
+[entries."雷装"]
+reading = "ライソウ"
+
+[entries."葉っぱ型"]
+reading = "ハッパガタ"
+
+[entries."使いやが"]
+reading = "ツカイヤガ"
+
+[entries."幸も不幸も"]
+reading = "コウモフコウモ"
+
+[entries."耳心地"]
+reading = "ミミゴコチ"
+
+[entries."高けー"]
+reading = "タケー"
+
+[entries."子猿"]
+reading = "コザル"
+
+[entries."猿腕"]
+reading = "サルウデ"
+
+[entries."問正せ"]
+reading = "トイタダセ"
+
+[entries."重ため"]
+reading = "オモタメ"
+
+[entries."抜け駆け"]
+reading = "ヌケガケ"
+
+[entries."ベタ褒め"]
+reading = "ベタボメ"
+
+[entries."うう寒"]
+reading = "ウウサム"
+
+[entries."語り口調"]
+reading = "カタリクチョウ"
+
+[entries."生いわし"]
+reading = "ナマイワシ"
+
+[entries."仔羊"]
+reading = "コヒツジ"
+
+[entries."近め"]
+reading = "チカメ"
+
+[entries."なんかの折"]
+reading = "ナンカノオリ"
+
+[entries."臭い口"]
+reading = "クサイクチ"
+
+[entries."子熊"]
+reading = "コグマ"
+
+[entries."編み地"]
+reading = "アミジ"
+
+[entries."金属床"]
+reading = "キンゾクユカ"
+
+[entries."事前払い"]
+reading = "ジゼンバライ"
+
+[entries."粉吹き"]
+reading = "コフキ"
+
+[entries."怖え"]
+reading = "コエエ"
+
+[entries."し甲斐"]
+reading = "シガイ"
+
+[entries."早よ"]
+reading = "ハヨ"
+
+[entries."粗に気づ"]
+reading = "アラニキヅ"
+
+[entries."薄汚え"]
+reading = "ウスギタネエ"
+
+[entries."温まら"]
+reading = "アタタマラ"
+
+[entries."温まっ"]
+reading = "アタタマッ"
+
+# add_entries.py で追加
+
+[entries."表鍵"]
+reading = "オモテカギ"
+
+[entries."子供舌"]
+reading = "コドモジタ"
+
+[entries."皇弟"]
+reading = "コウテイ"
+
+[entries."雇用主"]
+reading = "コヨウヌシ"
+
+[entries."黒霧"]
+reading = "クロキリ"
+
+[entries."爆盛"]
+reading = "バクモリ"
+
+[entries."お花摘み"]
+reading = "オハナツミ"
+
+[entries."黒烏龍"]
+reading = "クロウーロン"
+
+[entries."角大師"]
+reading = "ツノダイシ"
+
+[entries."牛こま"]
+reading = "ギュウコマ"
+
+[entries."即買い"]
+reading = "ソクガイ"
+
+[entries."細けえ"]
+reading = "コマケエ"
+
+[entries."四つ足"]
+reading = "ヨツアシ"
+
+[entries."獅子猿"]
+reading = "シシザル"
+
+[entries."前前前世"]
+reading = "ゼンゼンゼンセ"
+
+[entries."幾余年"]
+reading = "イクヨネン"
+
+[entries."潜ります"]
+reading = "モグリマス"
+
+[entries."お前唇"]
+reading = "オマエクチビル"
+
+[entries."悪りぃ"]
+reading = "ワリィ"
+
+[entries."冬籠り"]
+reading = "フユゴモリ"
+
+[entries."分かり易"]
+reading = "ワカリヤス"
+
+[entries."八岐"]
+reading = "ヤマタ"
+
+[entries."糞詰まり"]
+reading = "クソヅマリ"
+
+[entries."薬箱"]
+reading = "クスリバコ"
+
+[entries."懐き"]
+reading = "ナツキ"
+
+[entries."だる重"]
+reading = "ダルオモ"
+
+[entries."温まろ"]
+reading = "アタタマロ"
+
+[entries."光の礫"]
+reading = "ヒカリノツブテ"
+
+[entries."根尾谷"]
+reading = "ネオダニ"
+
+[entries."後追い"]
+reading = "アトオイ"
+
+[entries."兄上"]
+reading = "アニウエ"
+
+# 第96回 続き: 件数 3〜4 の組
+
+[entries."徒町"]
+reading = "カチマチ"
+
+[entries."茉莉花官吏伝"]
+reading = "マリカカンリデン"
+
+[entries."四六時中"]
+reading = "シロクジチュウ"
+
+[entries."ぶっ放さ"]
+reading = "ブッパナサ"
+
+[entries."厳しかっ"]
+reading = "キビシカッ"
+
+[entries."舞洲"]
+reading = "マイシマ"
+
+[entries."顕仁"]
+reading = "アキヒト"
+
+[entries."綴理"]
+reading = "ツヅリ"
+
+[entries."漁れ"]
+reading = "アサレ"
+
+[entries."擦りおろし"]
+reading = "スリオロシ"
+
+[entries."灯哉"]
+reading = "トウヤ"
+
+[entries."御徒町"]
+reading = "オカチマチ"

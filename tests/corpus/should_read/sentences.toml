@@ -339,3 +339,11 @@ expected = "ひわたりかなえじっそううれしい"
 [[case]]
 input = "大穢クリアした"
 expected = "おおえクリアした"
+
+[[case]]
+input = "レンきゅん"
+expected = "レンきゅん"
+
+[[case]]
+input = "てぃさんアゲハ蝶ながして"
+expected = "てぃさんアゲハちょうながして"

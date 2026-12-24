@@ -147,6 +147,33 @@ def check_block_keys(path: Path, errors: Errors, label: str, block: dict, allowe
             f"黙って無視し、 条件が空の match は常時発火に化けます。 typo を確認)",
         )
     check_run_scoped_values(path, errors, label, block)
+    check_condition_values(path, errors, label, block)
+    if allowed is MATCH_BLOCK_KEYS and not (set(block) & MATCH_CONDITION_KEYS):
+        errors.add_for(path, f"{label}: 条件が無い match は常に発火します (条件を 1 つ以上書く)")
+
+
+_STR_KEYS = ('prev_eq', 'next_eq', 'next_starts')
+_LIST_KEYS = ('prev_eq_any', 'next_eq_any', 'prev_ends_any', 'next_starts_any',
+              'next2_starts_any', 'input_contains_any')
+_BOOL_KEYS = ('prev_month', 'next_digit')
+_CHAR_TYPES = ('漢字', 'ひらがな', 'カタカナ', '英数', '記号')   # lib の CharType
+
+
+def check_condition_values(path: Path, errors: Errors, label: str, block: dict) -> None:
+    """条件値の型。 型の合わない entry は lib が黙って捨てる。"""
+    for key, v in block.items():
+        if key in _STR_KEYS:
+            ok = isinstance(v, str) and v != ''
+        elif key in _LIST_KEYS:
+            ok = isinstance(v, list) and bool(v) and all(isinstance(x, str) and x != '' for x in v)
+        elif key in _BOOL_KEYS:
+            ok = isinstance(v, bool)
+        elif key in ('prev_char_type', 'next_char_type'):
+            ok = v in _CHAR_TYPES
+        else:
+            continue
+        if not ok:
+            errors.add_for(path, f"{label}: {key} = {v!r} は型か値が不正")
 
 
 # prev / next の pseudo-token は **同じ文字種の連続** (lib の prev_logical_token /
@@ -977,6 +1004,23 @@ def check_cross_file_duplicates(
         )
 
 
+def check_names_kana(core_dir: Path, errors: Errors) -> None:
+    """core/names/ の読みがかなかどうか。"""
+    for f in sorted((core_dir / 'names').glob('**/*.toml')):
+        if f.name.endswith('.test.toml') or f.name == '_genre.toml':
+            continue
+        try:
+            entries = read_toml(f).get('entries') or {}
+        except Exception as e:
+            errors.add_for(f, f"parse error: {e}")
+            continue
+        for surface, v in entries.items():
+            readings = v if isinstance(v, list) else [v]
+            for r in readings:
+                if isinstance(r, str) and not is_kana(r):
+                    errors.add_for(f, f"'{surface}' → '{r}' (かなで書いてください)")
+
+
 def _normalize_kata(s: str) -> str:
     """ひらがな → 全角カタカナ正規化 (jukugo merge と同じ等価判定)。"""
     return ''.join(chr(ord(c) + 0x60) if 'ぁ' <= c <= 'ゖ' else c for c in s)
@@ -1039,6 +1083,17 @@ def check_jukugo_compat_surface(core_dir: Path, rules_dir: Path, errors: Errors)
             doc = read_toml(f)
         except Exception:
             continue
+        blocks = [(k, m) for k, v in (doc.get('entries') or {}).items() if isinstance(v, dict)
+                  for m in (v.get('match') or []) + (v.get('alt') or [])]
+        blocks += [(b.get('char'), m) for b in (doc.get('kanji') or [])
+                   for m in (b.get('match') or []) + (b.get('alt') or [])]
+        for owner, m in blocks:
+            for key in _STR_KEYS + _LIST_KEYS:
+                v = m.get(key)
+                for val in (v if isinstance(v, list) else [v]):
+                    if isinstance(val, str) and any(c in mapping for c in val):
+                        norm = ''.join(mapping.get(c, c) for c in val)
+                        errors.append(f'{rel}: 「{owner}」 の {key} = 「{val}」 は compat で正規化した入力に一致しない。 「{norm}」 にする')
         for key in (doc.get('entries') or {}):
             if any(c in mapping for c in key):
                 norm = ''.join(mapping.get(c, c) for c in key)
@@ -1254,10 +1309,17 @@ def main() -> int:
     def load_jukugo(p: Path) -> None:
         entries = validate_lookup(p, errors, warnings)
         jukugo.update(entries)
-        per_file_jukugo[p.name] = entries
+        per_file_jukugo[p.relative_to(core).as_posix()] = entries
+
+    single_sources: dict[str, list[str]] = {}
+
+    def add_singles(p: Path, entries: dict) -> None:
+        for ch in entries:
+            single_sources.setdefault(ch, []).append(p.relative_to(core).as_posix())
+        unihan.update(entries)
 
     def load_unihan(p: Path) -> None:
-        unihan.update(validate_lookup(p, errors, warnings))
+        add_singles(p, validate_lookup(p, errors, warnings))
 
     # 各 (paths, validator) ペア。paths は単一ファイル or 細分化サブディレクトリ配下。
     # jukugo / works はどちらも ≥2 字 surface の固定読み辞書として load_jukugo に流す
@@ -1265,7 +1327,7 @@ def main() -> int:
     # ★A2 alpha.11: `core/kanji/` の [[kanji]] block (= 旧 single_overrides の後継)
     # を unihan map にマージ (= cross-file 重複 check の対象)
     def load_kanji(p: Path) -> None:
-        unihan.update(validate_kanji_blocks(p, errors, warnings))
+        add_singles(p, validate_kanji_blocks(p, errors, warnings))
 
     # ★A2 alpha.11: 旧 format file (= core/single_overrides.toml + rules/context/)
     # は削除済 (= entry inline match + [[kanji]] block format に migration 完了)、
@@ -1317,6 +1379,10 @@ def main() -> int:
                 schema_checked += 1
 
     check_cross_file_duplicates(jukugo, unihan, errors)
+    for ch, files in sorted(single_sources.items()):
+        if len(files) > 1:
+            errors.add(f"単漢字の重複: '{ch}' が {', '.join(files)} にある (unihan と [[kanji]] はどちらか 1 か所)")
+    check_names_kana(core, errors)
     check_jukugo_divergent_reading(per_file_jukugo, errors)
     check_jukugo_match_shadowed(core, errors)
     check_jukugo_compat_surface(core, rules, errors)
