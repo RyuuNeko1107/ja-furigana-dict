@@ -86,3 +86,18 @@ input = "早めに寝た方がいい"
 mode = "hiragana"
 expected = "はやめにねたほうがいい"
 
+[[case]]
+input = "人気のないキャラ"
+mode = "hiragana"
+expected = "にんきのないキャラ"
+
+[[case]]
+input = "人気のないジャンル"
+mode = "hiragana"
+expected = "にんきのないジャンル"
+
+[[case]]
+input = "人気のない夜道"
+mode = "hiragana"
+expected = "ひとけのないよみち"
+
