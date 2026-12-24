@@ -333,6 +333,14 @@ expected = "ぎじゅつしゃがあつまる"
 note = "技術者 jukugo (= ギジュツシャ)"
 
 [[case]]
+input = "氷渡香名江実装嬉しい"
+expected = "ひわたりかなえじっそううれしい"
+
+[[case]]
+input = "大穢クリアした"
+expected = "おおえクリアした"
+
+[[case]]
 input = "レンきゅん"
 expected = "レンきゅん"
 
