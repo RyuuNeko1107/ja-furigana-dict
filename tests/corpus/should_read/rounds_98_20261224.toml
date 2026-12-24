@@ -1,0 +1,88 @@
+# 第98回: 辛 は食べ物・酒の話の文で から
+
+[[case]]
+input = "この日本酒は辛いな"
+mode = "hiragana"
+expected = "このにほんしゅはからいな"
+
+[[case]]
+input = "食べたら辛くてびっくりした"
+mode = "hiragana"
+expected = "たべたらからくてびっくりした"
+
+[[case]]
+input = "甘いと思ったら辛かった"
+mode = "hiragana"
+expected = "あまいとおもったらからかった"
+
+[[case]]
+input = "趣旨を理解するのが辛い"
+mode = "hiragana"
+expected = "しゅしをりかいするのがつらい"
+
+[[case]]
+input = "仕事に行くのが辛い"
+mode = "hiragana"
+expected = "しごとにいくのがつらい"
+
+[[case]]
+input = "食べられないのが辛い"
+mode = "hiragana"
+expected = "たべられないのがつらい"
+
+[[case]]
+input = "生きてて辛くない?"
+mode = "hiragana"
+expected = "いきててつらくない?"
+
+[[case]]
+input = "酒を飲ませるシーンが辛かった"
+mode = "hiragana"
+expected = "さけをのませるシーンがつらかった"
+
+# 人を指す 方 = かた
+[[case]]
+input = "撮ってくださった方がいる"
+mode = "hiragana"
+expected = "とってくださったかたがいる"
+
+[[case]]
+input = "ご来店いただける方のみ"
+mode = "hiragana"
+expected = "ごらいてんいただけるかたのみ"
+
+[[case]]
+input = "興味ある方はぜひ"
+mode = "hiragana"
+expected = "きょうみあるかたはぜひ"
+
+[[case]]
+input = "読みたい方いますか"
+mode = "hiragana"
+expected = "よみたいかたいますか"
+
+[[case]]
+input = "くださった方々に感謝"
+mode = "hiragana"
+expected = "くださったかたがたにかんしゃ"
+
+[[case]]
+input = "教えてくださった方法を試す"
+mode = "hiragana"
+expected = "おしえてくださったほうほうをためす"
+
+[[case]]
+input = "確認していただいた方がいいです"
+mode = "hiragana"
+expected = "かくにんしていただいたほうがいいです"
+
+[[case]]
+input = "どんな方向に進むのか"
+mode = "hiragana"
+expected = "どんなほうこうにすすむのか"
+
+[[case]]
+input = "早めに寝た方がいい"
+mode = "hiragana"
+expected = "はやめにねたほうがいい"
+
