@@ -1,0 +1,187 @@
+[meta]
+schema_version = "2"
+
+
+# 第97回
+
+[[case]]
+input = "普通の風邪なのが幸いか。"
+mode = "hiragana"
+expected = "ふつうのかぜなのがさいわいか。"
+
+[[case]]
+input = "わしはジャーファルの元夢女です"
+mode = "hiragana"
+expected = "わしはジャーファルのもとゆめじょです"
+
+[[case]]
+input = "うおおおお表紙入稿した"
+mode = "hiragana"
+expected = "うおおおおひょうしにゅうこうした"
+
+[[case]]
+input = "あまりにも表情が乏しかった"
+mode = "hiragana"
+expected = "あまりにもひょうじょうがとぼしかった"
+
+[[case]]
+input = "擦ったもんだの末に決まった"
+mode = "hiragana"
+expected = "すったもんだのすえにきまった"
+
+[[case]]
+input = "左心不全と診断された"
+mode = "hiragana"
+expected = "さしんふぜんとしんだんされた"
+
+[[case]]
+input = "右心不全もきっついで"
+mode = "hiragana"
+expected = "うしんふぜんもきっついで"
+
+[[case]]
+input = "側湾症とか聞いた"
+mode = "hiragana"
+expected = "そくわんしょうとかきいた"
+
+[[case]]
+input = "隣から弾む声聞こゆ"
+mode = "hiragana"
+expected = "となりからはずむこえきこゆ"
+
+[[case]]
+input = "怒りの鮫島克駿チャレンジ"
+mode = "hiragana"
+expected = "いかりのさめじまかつまチャレンジ"
+
+[[case]]
+input = "中村悠平にモノマネさせろ"
+mode = "hiragana"
+expected = "なかむらゆうへいにモノマネさせろ"
+
+[[case]]
+input = "夢女子向けの作品"
+mode = "hiragana"
+expected = "ゆめじょしむけのさくひん"
+
+[[case]]
+input = "壁に擦っちゃうな"
+mode = "hiragana"
+expected = "かべにこすっちゃうな"
+
+# 第97回 促音便の誤適用
+
+[[case]]
+input = "前髪の束感がいい"
+mode = "hiragana"
+expected = "まえがみのたばかんがいい"
+
+[[case]]
+input = "何億回見てもいい"
+mode = "hiragana"
+expected = "なんおくかいみてもいい"
+
+[[case]]
+input = "除湿器の二段構えで"
+mode = "hiragana"
+expected = "じょしつきのにだんがまえで"
+
+[[case]]
+input = "来月の試着会に行く"
+mode = "hiragana"
+expected = "らいげつのしちゃくかいにいく"
+
+[[case]]
+input = "毎日お得券がいい"
+mode = "hiragana"
+expected = "まいにちおとくけんがいい"
+
+[[case]]
+input = "雪室貯蔵米を買った"
+mode = "hiragana"
+expected = "ゆきむろちょぞうべいをかった"
+
+[[case]]
+input = "初報だから速報が出る"
+mode = "hiragana"
+expected = "しょほうだからそくほうがでる"
+
+[[case]]
+input = "解体は絶許です"
+mode = "hiragana"
+expected = "かいたいはぜつゆるです"
+
+[[case]]
+input = "今週は鬱回だった"
+mode = "hiragana"
+expected = "こんしゅうはうつかいだった"
+
+[[case]]
+input = "極狭スペースに作った"
+mode = "hiragana"
+expected = "ごくせまスペースにつくった"
+
+[[case]]
+input = "一兄欲しかったな"
+mode = "hiragana"
+expected = "いちにいほしかったな"
+
+[[case]]
+input = "颯真くんが可愛い"
+mode = "hiragana"
+expected = "そうまくんがかわいい"
+
+[[case]]
+input = "清島颯汰が出る"
+mode = "hiragana"
+expected = "せいしまそうたがでる"
+
+[[case]]
+input = "颯希ちゃんおめでとう"
+mode = "hiragana"
+expected = "さつきちゃんおめでとう"
+
+[[case]]
+input = "約束感がある"
+mode = "hiragana"
+expected = "やくそくかんがある"
+
+[[case]]
+input = "結束感がある"
+mode = "hiragana"
+expected = "けっそくかんがある"
+
+[[case]]
+input = "拘束感がある"
+mode = "hiragana"
+expected = "こうそくかんがある"
+
+[[case]]
+input = "収束感がある"
+mode = "hiragana"
+expected = "しゅうそくかんがある"
+
+[[case]]
+input = "装束感がある"
+mode = "hiragana"
+expected = "しょうぞくかんがある"
+
+[[case]]
+input = "花束感がある"
+mode = "hiragana"
+expected = "はなたばかんがある"
+
+[[case]]
+input = "晃牙.一彩.鉄虎"
+mode = "hiragana"
+expected = "こうが.ひいろ.てとら"
+
+[[case]]
+input = "ソレで十分間に合ってる"
+mode = "hiragana"
+expected = "ソレでじゅうぶんまにあってる"
+
+[[case]]
+input = "十分間待ってください"
+mode = "hiragana"
+expected = "じゅっぷんかんまってください"

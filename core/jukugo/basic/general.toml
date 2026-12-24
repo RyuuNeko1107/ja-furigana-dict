@@ -7153,6 +7153,12 @@ weight = 30
 [entries."人気"]
 reading = "ニンキ"
 
+# 人気のないキャラ / 作品 = にんき (後ろが作品や商品の語なら ひとけ ではない)
+[[entries."人気".match]]
+reading = "ニンキ"
+next_eq_any = ["のない", "がない"]
+next2_starts_any = ["キャラ", "ジャンル", "カプ", "コンテンツ", "商品", "作品", "作家", "選手", "方"]
+
 # 「が無い/が無かった/がない/がなかった」 で否定 → 「ヒトケ」 (= 人気が無い場所)
 # next_logical_token は char-class 連続を 1 pseudo-token として返すので、
 # 「がない」 全体を next_eq_any で列挙する (= next_eq "が" だと "がない" ≠ "が" で失敗)
@@ -7191,6 +7197,11 @@ next2_starts_any = ["暮", "生", "続", "営"]
 
 [entries."十分"]
 reading = "ジュウブン"
+
+# 十分間に合う = じゅうぶん まにあう
+[[entries."十分".match]]
+reading = "ジュウブン"
+input_contains_any = ["十分間に合"]
 
 # あと十分 / 約十分 / たった十分 = 10 分 (ジュップン)
 [[entries."十分".match]]
