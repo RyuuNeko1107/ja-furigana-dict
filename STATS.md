@@ -24,14 +24,14 @@ git に commit されている master HEAD の状態を基準にする。
 | カテゴリ | エントリ数 | サイズ |
 |---|---:|---:|
 | [**単漢字**](#単漢字) (`core/unihan/*`、 水準別 5 ファイル) | **40,654** | **728 KB** |
-| [**熟語**](#熟語) (`core/jukugo/*`、手動 PR メンテ) | **53,015** | **2.08 MB** |
+| [**熟語**](#熟語) (`core/jukugo/*`、手動 PR メンテ) | **53,018** | **2.08 MB** |
 | [**作品造語**](#作品造語) (`core/works/*`、作品単位 1 ファイル) | **1,706** | **133 KB** |
 | [**外来語**](#外来語) (`core/loanwords/*`、IT 用語等の英字 surface) | **3,717** | **102 KB** |
 | [**分類前 inbox**](#分類前-inbox) (`core/_inbox.toml`、 後で振り分ける一時置き場) | **1,561** | **126 KB** |
 | [**単漢字 [[kanji]] format**](#単漢字-kanji-format) (`core/kanji/*`、 default + 文脈分岐 reading) | **2,796** | **404 KB** |
 | [**異体字**](#異体字) (`rules/compat.toml`) | **436** | **6.1 KB** |
 | [**エンジンルール**](#エンジンルール) (`rules/`) | **1,119** | **84 KB** |
-| **合計** | **105,004** | **3.63 MB** |
+| **合計** | **105,007** | **3.63 MB** |
 <!-- AUTO-GENERATED:SUMMARY:END -->
 
 ## 内訳
@@ -56,7 +56,7 @@ git に commit されている master HEAD の状態を基準にする。
 
 `core/jukugo/<genre>/*` — 手動 PR メンテのジャンル別 jukugo (≥ 2 字 surface)。 lib の Step 3 (jukugo lookup) で Lindera より優先採用。 各 genre dir の `_genre.toml` がカテゴリ description を持つ。
 
-**合計**: 53,015 件 / 2.08 MB (genre 6 区分)
+**合計**: 53,018 件 / 2.08 MB (genre 6 区分)
 
 #### 自然・生命
 
@@ -133,7 +133,7 @@ git に commit されている master HEAD の状態を基準にする。
 | [`core/jukugo/proper/wiki_place_names.toml`](core/jukugo/proper/wiki_place_names.toml) | 9,878 | 432 KB | Wikipedia の読みがそろう地名・山名・橋名 (末尾 橋/通/川/島/山/谷/城) |
 | [`core/jukugo/proper/people.toml`](core/jukugo/proper/people.toml) | 3,598 | 132 KB | 人名 (実在の個人の姓・名・フルネーム・芸名・歴史上の人物) |
 | [`core/jukugo/proper/places.toml`](core/jukugo/proper/places.toml) | 1,192 | 45 KB | 地名・施設名 (自治体・町名・駅・山川・神社仏閣など) |
-| [`core/jukugo/proper/titles_orgs.toml`](core/jukugo/proper/titles_orgs.toml) | 1,104 | 47 KB | 組織・作品・キャラクター名 (団体・ブランド・題名・登場人物) |
+| [`core/jukugo/proper/titles_orgs.toml`](core/jukugo/proper/titles_orgs.toml) | 1,106 | 47 KB | 組織・作品・キャラクター名 (団体・ブランド・題名・登場人物) |
 | [`core/jukugo/proper/given_names.toml`](core/jukugo/proper/given_names.toml) | 859 | 32 KB | 下の名前 (UniDic 人名で読みが一意の語) |
 | [`core/jukugo/proper/diet_members.toml`](core/jukugo/proper/diet_members.toml) | 818 | 32 KB | 国会議員の名前 (国会会議録の発言者の読み) |
 | [`core/jukugo/proper/personal_names.toml`](core/jukugo/proper/personal_names.toml) | 529 | 28 KB | 人名 (戦国 / 平安 / 江戸 / 明治大正 / 古典作家、現代私人除く) |
@@ -143,7 +143,7 @@ git に commit されている master HEAD の状態を基準にする。
 | [`core/jukugo/proper/sumo_shikona.toml`](core/jukugo/proper/sumo_shikona.toml) | 45 | 3.4 KB | 大相撲 力士の四股名 (公式読み) |
 | [`core/jukugo/proper/proper_nouns.toml`](core/jukugo/proper/proper_nouns.toml) | 37 | 2.1 KB | 固有名詞 (大学 / 中央官庁 / 元号 / 歴史的事象、PR 募集中) |
 | [`core/jukugo/proper/sake_brands.toml`](core/jukugo/proper/sake_brands.toml) | 32 | 2.2 KB | (用途未設定 — ファイル冒頭に `[meta] description = "..."` を追加) |
-| **小計** (13 ファイル) | **19,181** | **818 KB** | |
+| **小計** (13 ファイル) | **19,183** | **818 KB** | |
 
 #### 物体・工芸
 
@@ -170,7 +170,7 @@ git に commit されている master HEAD の状態を基準にする。
 
 | ファイル | エントリ数 | サイズ | 用途 |
 |---|---:|---:|---|
-| [`core/jukugo/basic/general.toml`](core/jukugo/basic/general.toml) | 7,830 | 343 KB | 二字・三字の一般熟語 (季節 / 行事 / 慣用句 含む) |
+| [`core/jukugo/basic/general.toml`](core/jukugo/basic/general.toml) | 7,831 | 343 KB | 二字・三字の一般熟語 (季節 / 行事 / 慣用句 含む) |
 | [`core/jukugo/basic/compounds.toml`](core/jukugo/basic/compounds.toml) | 6,168 | 218 KB | 一般語 (普通の名詞・動詞・形容詞・慣用句・四字熟語・活用形つきの語) |
 | [`core/jukugo/basic/jmnedict_bridge_terms.toml`](core/jukugo/basic/jmnedict_bridge_terms.toml) | 3,192 | 114 KB | JMnedict 参照の橋の名前の読み (〜ばし) (確認済みのみ) |
 | [`core/jukugo/basic/ndlsh_terms.toml`](core/jukugo/basic/ndlsh_terms.toml) | 1,074 | 47 KB | NDLSH 参照の専門用語・分類名・王朝名などの読み (確認済みのみ) |
@@ -181,7 +181,7 @@ git に commit されている master HEAD の状態を基準にする。
 | [`core/jukugo/basic/four_char.toml`](core/jukugo/basic/four_char.toml) | 36 | 2.5 KB | 四字熟語 (4 字 + 全 CJK 漢字) |
 | [`core/jukugo/basic/split_guard.toml`](core/jukugo/basic/split_guard.toml) | 33 | 4.0 KB | Lindera の 「熟語 + か」 分割に負けないための tie-break entry |
 | [`core/jukugo/basic/foreign.toml`](core/jukugo/basic/foreign.toml) | 12 | 611 B | 外来語 (カタカナ語・英字を含む語) |
-| **小計** (11 ファイル) | **19,197** | **758 KB** | |
+| **小計** (11 ファイル) | **19,198** | **758 KB** | |
 
 
 ### 作品造語
@@ -344,7 +344,7 @@ VTuber の名前 (姓・フルネーム、 公式読みベース)
 
 | ファイル | 文字数 | ルール数 | サイズ | 用途 |
 |---|---:|---:|---:|---|
-| [`core/kanji/overrides.toml`](core/kanji/overrides.toml) | 2,796 | 4,546 | 404 KB | 単漢字 default override + 文脈分岐 reading |
+| [`core/kanji/overrides.toml`](core/kanji/overrides.toml) | 2,796 | 4,550 | 404 KB | 単漢字 default override + 文脈分岐 reading |
 
 ### 異体字
 
@@ -423,7 +423,7 @@ QA は **corpus 回帰** (`tests/corpus/should_read.toml` 等の永続スナッ�
 <!-- AUTO-GENERATED:QA:BEGIN -->
 ### Corpus (回帰)
 
-**合計**: should_read 15635 ケース / should_not_read_yet 1 ケース / out_of_scope 0 ケース
+**合計**: should_read 15647 ケース / should_not_read_yet 1 ケース / out_of_scope 0 ケース
 
 | バケット | ファイル | ケース数 |
 |---|---|---:|
@@ -456,6 +456,7 @@ QA は **corpus 回帰** (`tests/corpus/should_read.toml` 等の永続スナッ�
 |  | [`tests/corpus/should_read/lib_verb_stem_20260918.toml`](tests/corpus/should_read/lib_verb_stem_20260918.toml) | 88 |
 |  | [`tests/corpus/should_read/matchhits_20260612.toml`](tests/corpus/should_read/matchhits_20260612.toml) | 24 |
 |  | [`tests/corpus/should_read/name_suffix_20260612.toml`](tests/corpus/should_read/name_suffix_20260612.toml) | 55 |
+|  | [`tests/corpus/should_read/nenmatsu_20261226.toml`](tests/corpus/should_read/nenmatsu_20261226.toml) | 12 |
 |  | [`tests/corpus/should_read/probe_20260621.toml`](tests/corpus/should_read/probe_20260621.toml) | 87 |
 |  | [`tests/corpus/should_read/probe_20260706.toml`](tests/corpus/should_read/probe_20260706.toml) | 17 |
 |  | [`tests/corpus/should_read/probe_20260811_surname_suffix.toml`](tests/corpus/should_read/probe_20260811_surname_suffix.toml) | 29 |
