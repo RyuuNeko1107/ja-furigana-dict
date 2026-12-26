@@ -2799,6 +2799,30 @@ reading = "ホノオ"
 char = "年"
 default = "ネン"
 
+# 2026-12-26 年が明ける / 年が変わる = トシ (単独で ネン になり「ねんがあけた」)。 来年 / 半年 / 2026年 は ネン のまま
+[[kanji.match]]
+prev_eq_any = ["無事", "今日", "今夜", "明日"]
+next_eq = "が"
+next2_starts_any = ["明", "変"]
+reading = "トシ"
+
+[[kanji.match]]
+prev_char_type = "漢字"
+next_eq = "が"
+next2_starts_any = ["明", "変"]
+reading = "ネン"
+
+[[kanji.match]]
+prev_char_type = "英数"
+next_eq = "が"
+next2_starts_any = ["明", "変"]
+reading = "ネン"
+
+[[kanji.match]]
+next_eq = "が"
+next2_starts_any = ["明", "変"]
+reading = "トシ"
+
 # ★2026-09-25 裁判例: 年５分 / 年五分 / 年3% (利率) = ネン。 下の トシ より先に置く
 [[kanji.match]]
 next_digit = true

@@ -1,0 +1,64 @@
+[meta]
+schema_version = "2"
+
+# 年末年始の読み上げで出た誤読 (年が明ける = ネン / 行く年来る年 = ゆくねん / 小吉 = こよし・こきち)
+
+[[case]]
+input = "年が明けた"
+mode = "hiragana"
+expected = "としがあけた"
+
+[[case]]
+input = "年が明ける"
+mode = "hiragana"
+expected = "としがあける"
+
+[[case]]
+input = "年が変わる"
+mode = "hiragana"
+expected = "としがかわる"
+
+[[case]]
+input = "もうすぐ年が明ける"
+mode = "hiragana"
+expected = "もうすぐとしがあける"
+
+[[case]]
+input = "来年が明けたら"
+mode = "hiragana"
+expected = "らいねんがあけたら"
+
+[[case]]
+input = "今年が変わる"
+mode = "hiragana"
+expected = "ことしがかわる"
+
+[[case]]
+input = "半年が変わる"
+mode = "hiragana"
+expected = "はんとしがかわる"
+
+[[case]]
+input = "三年が明けた"
+mode = "hiragana"
+expected = "さんねんがあけた"
+
+[[case]]
+input = "行く年来る年"
+mode = "hiragana"
+expected = "ゆくとしくるとし"
+
+[[case]]
+input = "行く年くる年"
+mode = "hiragana"
+expected = "ゆくとしくるとし"
+
+[[case]]
+input = "おみくじ引いたら小吉"
+mode = "hiragana"
+expected = "おみくじひいたらしょうきち"
+
+[[case]]
+input = "小吉だった"
+mode = "hiragana"
+expected = "しょうきちだった"
