@@ -155,3 +155,129 @@ input = "清一色裏ドラ"
 mode = "hiragana"
 expected = "ちんいつうらドラ"
 note = "麻雀の文"
+
+[[case]]
+input = "ロンー！清一色"
+mode = "hiragana"
+expected = "ロンー!ちんいつ"
+note = "麻雀の文"
+
+[[case]]
+input = "ツモー！清一色"
+mode = "hiragana"
+expected = "ツモー!ちんいつ"
+note = "麻雀の文"
+
+[[case]]
+input = "リーチー！清一色"
+mode = "hiragana"
+expected = "リーチー!ちんいつ"
+note = "麻雀の文"
+
+[[case]]
+input = "タンヤオドラ清一色"
+mode = "hiragana"
+expected = "タンヤオドラちんいつ"
+note = "麻雀の文"
+
+[[case]]
+input = "オープンリーチで清一色"
+mode = "hiragana"
+expected = "オープンリーチでちんいつ"
+note = "麻雀の文"
+
+[[case]]
+input = "清一色で安牌がない"
+mode = "hiragana"
+expected = "ちんいつであんぱいがない"
+note = "麻雀の文"
+
+[[case]]
+input = "危険牌を切ったら清一色だった"
+mode = "hiragana"
+expected = "きけんぱいをきったらちんいつだった"
+note = "麻雀の文"
+
+[[case]]
+input = "清一色の生牌"
+mode = "hiragana"
+expected = "ちんいつのなまぱい"
+note = "麻雀の文"
+
+[[case]]
+input = "チートイツより清一色"
+mode = "hiragana"
+expected = "チートイツよりちんいつ"
+note = "麻雀の文"
+
+[[case]]
+input = "ロンTの色は清一色"
+mode = "hiragana"
+expected = "ロンTのいろはせいいっしょく"
+note = "麻雀の文ではない"
+
+[[case]]
+input = "ドラもんと清一色"
+mode = "hiragana"
+expected = "ドラもんとせいいっしょく"
+note = "麻雀の文ではない"
+
+[[case]]
+input = "ドラの音が鳴り清一色の行列"
+mode = "hiragana"
+expected = "ドラのおとがなりせいいっしょくのぎょうれつ"
+note = "麻雀の文ではない"
+
+[[case]]
+input = "リーチの長い選手は清一色"
+mode = "hiragana"
+expected = "リーチのながいせんしゅはせいいっしょく"
+note = "麻雀の文ではない"
+
+[[case]]
+input = "ロンTの順子さん"
+mode = "hiragana"
+expected = "ロンTのじゅんこさん"
+note = "麻雀の文ではない"
+
+[[case]]
+input = "ドラもんと順子さん"
+mode = "hiragana"
+expected = "ドラもんとじゅんこさん"
+note = "麻雀の文ではない"
+
+[[case]]
+input = "リーチの長い順子さん"
+mode = "hiragana"
+expected = "リーチのながいじゅんこさん"
+note = "麻雀の文ではない"
+
+[[case]]
+input = "ロンTの東風"
+mode = "hiragana"
+expected = "ロンTのこち"
+note = "麻雀の文ではない"
+
+[[case]]
+input = "タンヤオドラの順子"
+mode = "hiragana"
+expected = "タンヤオドラのしゅんつ"
+note = "順子: 麻雀の文"
+
+[[case]]
+input = "ロンー！順子"
+mode = "hiragana"
+expected = "ロンー!しゅんつ"
+note = "順子: 麻雀の文"
+
+[[case]]
+input = "ツモー！東風"
+mode = "hiragana"
+expected = "ツモー!とんぷう"
+note = "東風: 麻雀の文"
+
+[[case]]
+input = "メロンー！東風"
+mode = "hiragana"
+expected = "メロンー!こち"
+note = "東風: 麻雀の文ではない"
