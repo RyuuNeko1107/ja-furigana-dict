@@ -1,0 +1,504 @@
+# 清一色の麻雀読み (チンイツ)。 話題語の追加と、 語の一部 (メロン / ドラマ) で切り替わらないことの固定
+
+# 麻雀の文は対象の語の読みだけを固定する (周りの語の読みは正解として固定しない)
+
+[[case]]
+input = "ホンイツより清一色"
+mode = "hiragana"
+note = "麻雀の文"
+
+[[case.targets]]
+surface = "清一色"
+reading = "ちんいつ"
+
+[[case]]
+input = "メンゼンで清一色"
+mode = "hiragana"
+note = "麻雀の文"
+
+[[case.targets]]
+surface = "清一色"
+reading = "ちんいつ"
+
+[[case]]
+input = "染め手の清一色"
+mode = "hiragana"
+note = "麻雀の文"
+
+[[case.targets]]
+surface = "清一色"
+reading = "ちんいつ"
+
+[[case]]
+input = "雀荘で清一色"
+mode = "hiragana"
+note = "麻雀の文"
+
+[[case.targets]]
+surface = "清一色"
+reading = "ちんいつ"
+
+[[case]]
+input = "清一色、ロン！"
+mode = "hiragana"
+note = "麻雀の文"
+
+[[case.targets]]
+surface = "清一色"
+reading = "ちんいつ"
+
+[[case]]
+input = "リーチツモ清一色"
+mode = "hiragana"
+note = "麻雀の文"
+
+[[case.targets]]
+surface = "清一色"
+reading = "ちんいつ"
+
+[[case]]
+input = "清一色ドラ3"
+mode = "hiragana"
+note = "麻雀の文"
+
+[[case.targets]]
+surface = "清一色"
+reading = "ちんいつ"
+
+[[case]]
+input = "清一色"
+mode = "hiragana"
+expected = "せいいっしょく"
+note = "麻雀の文ではない (語の一部は話題語にしない)"
+
+[[case]]
+input = "清一色、できた！"
+mode = "hiragana"
+expected = "せいいっしょく、できた!"
+note = "麻雀の文ではない (語の一部は話題語にしない)"
+
+[[case]]
+input = "今日は清一色で上がれた"
+mode = "hiragana"
+expected = "きょうはせいいっしょくであがれた"
+note = "麻雀の文ではない (語の一部は話題語にしない)"
+
+[[case]]
+input = "このドラマの出演者は清一色の男性だ"
+mode = "hiragana"
+expected = "このドラマのしゅつえんしゃはせいいっしょくのだんせいだ"
+note = "麻雀の文ではない (語の一部は話題語にしない)"
+
+[[case]]
+input = "メロンを食べながら清一色を狙う"
+mode = "hiragana"
+expected = "メロンをたべながらせいいっしょくをねらう"
+note = "麻雀の文ではない (語の一部は話題語にしない)"
+
+[[case]]
+input = "サロンの客は清一色の男性だ"
+mode = "hiragana"
+expected = "サロンのきゃくはせいいっしょくのだんせいだ"
+note = "麻雀の文ではない (語の一部は話題語にしない)"
+
+[[case]]
+input = "ドラえもんの映画は清一色だ"
+mode = "hiragana"
+expected = "ドラえもんのえいがはせいいっしょくだ"
+note = "麻雀の文ではない (語の一部は話題語にしない)"
+
+[[case]]
+input = "マツモトさんの職場は清一色の男性だ"
+mode = "hiragana"
+expected = "マツモトさんのしょくばはせいいっしょくのだんせいだ"
+note = "麻雀の文ではない (語の一部は話題語にしない)"
+
+[[case]]
+input = "独立直後の役員は清一色だ"
+mode = "hiragana"
+expected = "どくりつちょくごのやくいんはせいいっしょくだ"
+note = "麻雀の文ではない (語の一部は話題語にしない)"
+
+[[case]]
+input = "関東風の味付けで清一色の食卓"
+mode = "hiragana"
+expected = "かんとうふうのあじつけでせいいっしょくのしょくたく"
+note = "麻雀の文ではない (語の一部は話題語にしない)"
+
+[[case]]
+input = "位牌の前で清一色の服を着る"
+mode = "hiragana"
+expected = "いはいのまえでせいいっしょくのふくをきる"
+note = "麻雀の文ではない (語の一部は話題語にしない)"
+
+[[case]]
+input = "アウトリーチ活動の担当は清一色の男性だ"
+mode = "hiragana"
+expected = "アウトリーチかつどうのたんとうはせいいっしょくのだんせいだ"
+note = "麻雀の文ではない (語の一部は話題語にしない)"
+
+[[case]]
+input = "メンゼンの順子"
+mode = "hiragana"
+note = "順子 / 東風 も同じ語の切れ目の扱い"
+
+[[case.targets]]
+surface = "順子"
+reading = "しゅんつ"
+
+[[case]]
+input = "メロンを順子さんと食べた"
+mode = "hiragana"
+expected = "メロンをじゅんこさんとたべた"
+note = "順子 / 東風 も同じ語の切れ目の扱い"
+
+[[case]]
+input = "ドラマを順子さんと見た"
+mode = "hiragana"
+expected = "ドラマをじゅんこさんとみた"
+note = "順子 / 東風 も同じ語の切れ目の扱い"
+
+[[case]]
+input = "位牌の前で順子さんと会った"
+mode = "hiragana"
+expected = "いはいのまえでじゅんこさんとあった"
+note = "順子 / 東風 も同じ語の切れ目の扱い"
+
+[[case]]
+input = "東風が吹いてロングヘアが揺れる"
+mode = "hiragana"
+expected = "こちがふいてロングヘアがゆれる"
+note = "順子 / 東風 も同じ語の切れ目の扱い"
+
+[[case]]
+input = "清一色ドラ"
+mode = "hiragana"
+note = "麻雀の文"
+
+[[case.targets]]
+surface = "清一色"
+reading = "ちんいつ"
+
+[[case]]
+input = "清一色裏ドラ"
+mode = "hiragana"
+note = "麻雀の文"
+
+[[case.targets]]
+surface = "清一色"
+reading = "ちんいつ"
+
+[[case]]
+input = "ロンー！清一色"
+mode = "hiragana"
+note = "麻雀の文"
+
+[[case.targets]]
+surface = "清一色"
+reading = "ちんいつ"
+
+[[case]]
+input = "ツモー！清一色"
+mode = "hiragana"
+note = "麻雀の文"
+
+[[case.targets]]
+surface = "清一色"
+reading = "ちんいつ"
+
+[[case]]
+input = "リーチー！清一色"
+mode = "hiragana"
+note = "麻雀の文"
+
+[[case.targets]]
+surface = "清一色"
+reading = "ちんいつ"
+
+[[case]]
+input = "タンヤオドラ清一色"
+mode = "hiragana"
+note = "麻雀の文"
+
+[[case.targets]]
+surface = "清一色"
+reading = "ちんいつ"
+
+[[case]]
+input = "オープンリーチで清一色"
+mode = "hiragana"
+note = "麻雀の文"
+
+[[case.targets]]
+surface = "清一色"
+reading = "ちんいつ"
+
+[[case]]
+input = "清一色で安牌がない"
+mode = "hiragana"
+note = "麻雀の文"
+
+[[case.targets]]
+surface = "清一色"
+reading = "ちんいつ"
+
+[[case]]
+input = "危険牌を切ったら清一色だった"
+mode = "hiragana"
+note = "麻雀の文"
+
+[[case.targets]]
+surface = "清一色"
+reading = "ちんいつ"
+
+[[case]]
+input = "清一色の生牌"
+mode = "hiragana"
+note = "麻雀の文"
+
+[[case.targets]]
+surface = "清一色"
+reading = "ちんいつ"
+
+[[case]]
+input = "チートイツより清一色"
+mode = "hiragana"
+note = "麻雀の文"
+
+[[case.targets]]
+surface = "清一色"
+reading = "ちんいつ"
+
+[[case]]
+input = "ロンTの色は清一色"
+mode = "hiragana"
+expected = "ロンTのいろはせいいっしょく"
+note = "麻雀の文ではない"
+
+[[case]]
+input = "ドラもんと清一色"
+mode = "hiragana"
+expected = "ドラもんとせいいっしょく"
+note = "麻雀の文ではない"
+
+[[case]]
+input = "ドラの音が鳴り清一色の行列"
+mode = "hiragana"
+expected = "ドラのおとがなりせいいっしょくのぎょうれつ"
+note = "麻雀の文ではない"
+
+[[case]]
+input = "リーチの長い選手は清一色"
+mode = "hiragana"
+expected = "リーチのながいせんしゅはせいいっしょく"
+note = "麻雀の文ではない"
+
+[[case]]
+input = "ロンTの順子さん"
+mode = "hiragana"
+expected = "ロンTのじゅんこさん"
+note = "麻雀の文ではない"
+
+[[case]]
+input = "ドラもんと順子さん"
+mode = "hiragana"
+expected = "ドラもんとじゅんこさん"
+note = "麻雀の文ではない"
+
+[[case]]
+input = "リーチの長い順子さん"
+mode = "hiragana"
+expected = "リーチのながいじゅんこさん"
+note = "麻雀の文ではない"
+
+[[case]]
+input = "ロンTの東風"
+mode = "hiragana"
+expected = "ロンTのこち"
+note = "麻雀の文ではない"
+
+[[case]]
+input = "タンヤオドラの順子"
+mode = "hiragana"
+note = "順子: 麻雀の文"
+
+[[case.targets]]
+surface = "順子"
+reading = "しゅんつ"
+
+[[case]]
+input = "ロンー！順子"
+mode = "hiragana"
+note = "順子: 麻雀の文"
+
+[[case.targets]]
+surface = "順子"
+reading = "しゅんつ"
+
+[[case]]
+input = "ツモー！東風"
+mode = "hiragana"
+note = "東風: 麻雀の文"
+
+[[case.targets]]
+surface = "東風"
+reading = "とんぷう"
+
+[[case]]
+input = "メロンー！東風"
+mode = "hiragana"
+expected = "メロンー!こち"
+note = "東風: 麻雀の文ではない"
+
+[[case]]
+input = "役満清一色"
+mode = "hiragana"
+note = "麻雀の文"
+
+[[case.targets]]
+surface = "清一色"
+reading = "ちんいつ"
+
+[[case]]
+input = "清一色役満"
+mode = "hiragana"
+note = "麻雀の文"
+
+[[case.targets]]
+surface = "清一色"
+reading = "ちんいつ"
+
+[[case]]
+input = "立直清一色"
+mode = "hiragana"
+note = "麻雀の文"
+
+[[case.targets]]
+surface = "清一色"
+reading = "ちんいつ"
+
+[[case]]
+input = "清一色立直"
+mode = "hiragana"
+note = "麻雀の文"
+
+[[case.targets]]
+surface = "清一色"
+reading = "ちんいつ"
+
+[[case]]
+input = "清一色和了"
+mode = "hiragana"
+note = "麻雀の文"
+
+[[case.targets]]
+surface = "清一色"
+reading = "ちんいつ"
+
+[[case]]
+input = "南場清一色"
+mode = "hiragana"
+note = "麻雀の文"
+
+[[case.targets]]
+surface = "清一色"
+reading = "ちんいつ"
+
+[[case]]
+input = "半荘清一色"
+mode = "hiragana"
+note = "麻雀の文"
+
+[[case.targets]]
+surface = "清一色"
+reading = "ちんいつ"
+
+[[case]]
+input = "牌清一色"
+mode = "hiragana"
+note = "麻雀の文"
+
+[[case.targets]]
+surface = "清一色"
+reading = "ちんいつ"
+
+[[case]]
+input = "役満順子"
+mode = "hiragana"
+note = "麻雀の文"
+
+[[case.targets]]
+surface = "順子"
+reading = "しゅんつ"
+
+[[case]]
+input = "順子立直"
+mode = "hiragana"
+note = "麻雀の文"
+
+[[case.targets]]
+surface = "順子"
+reading = "しゅんつ"
+
+[[case]]
+input = "ドラ5で清一色"
+mode = "hiragana"
+note = "麻雀の文"
+
+[[case.targets]]
+surface = "清一色"
+reading = "ちんいつ"
+
+[[case]]
+input = "ドラ爆の清一色"
+mode = "hiragana"
+note = "麻雀の文"
+
+[[case.targets]]
+surface = "清一色"
+reading = "ちんいつ"
+
+[[case]]
+input = "表ドラ乗って清一色"
+mode = "hiragana"
+note = "麻雀の文"
+
+[[case.targets]]
+surface = "清一色"
+reading = "ちんいつ"
+
+[[case]]
+input = "ドラ満載の清一色"
+mode = "hiragana"
+note = "麻雀の文"
+
+[[case.targets]]
+surface = "清一色"
+reading = "ちんいつ"
+
+[[case]]
+input = "ドラ切りで清一色"
+mode = "hiragana"
+note = "麻雀の文"
+
+[[case.targets]]
+surface = "清一色"
+reading = "ちんいつ"
+
+[[case]]
+input = "独立直後清一色"
+mode = "hiragana"
+expected = "どくりつちょくごせいいっしょく"
+note = "麻雀の文ではない"
+
+[[case]]
+input = "関東風清一色"
+mode = "hiragana"
+expected = "かんとうふうせいいっしょく"
+note = "麻雀の文ではない"
+
+[[case]]
+input = "代表ドラえもんと清一色"
+mode = "hiragana"
+expected = "だいひょうドラえもんとせいいっしょく"
+note = "麻雀の文ではない"

@@ -173,13 +173,13 @@ note = "元号優先 (麻雀 テンホー は採らない)"
 [[case]]
 input = "リーチしたけど清一色が見えてる"
 mode = "hiragana"
-expected = "リーチしたけどちんいーそーがみえてる"
+expected = "リーチしたけどちんいつがみえてる"
 note = "ADR-0010 文スコープ: 離れたリーチで麻雀読みへ"
 
 [[case]]
 input = "麻雀で清一色狙い"
 mode = "hiragana"
-expected = "まーじゃんでちんいーそーねらい"
+expected = "まーじゃんでちんいつねらい"
 note = "同上"
 
 [[case]]

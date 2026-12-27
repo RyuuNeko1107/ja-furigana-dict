@@ -126,6 +126,7 @@ MATCH_CONDITION_KEYS = {
     'prev_char_type', 'next_char_type',
     'prev_month', 'next_digit',
     'input_contains_any',   # 文スコープ (入力文全体の部分一致、 lib 0.4.0〜)
+    'word_boundary',        # input_contains_any の語を長い語の一部では当てない (単独では条件にならない)
 }
 MATCH_BLOCK_KEYS = MATCH_CONDITION_KEYS | {'reading'}
 ALT_BLOCK_KEYS = MATCH_CONDITION_KEYS | {'reading', 'sense', 'weight'}
@@ -148,14 +149,14 @@ def check_block_keys(path: Path, errors: Errors, label: str, block: dict, allowe
         )
     check_run_scoped_values(path, errors, label, block)
     check_condition_values(path, errors, label, block)
-    if allowed is MATCH_BLOCK_KEYS and not (set(block) & MATCH_CONDITION_KEYS):
+    if allowed is MATCH_BLOCK_KEYS and not (set(block) & MATCH_CONDITION_KEYS - {'word_boundary'}):
         errors.add_for(path, f"{label}: 条件が無い match は常に発火します (条件を 1 つ以上書く)")
 
 
 _STR_KEYS = ('prev_eq', 'next_eq', 'next_starts')
 _LIST_KEYS = ('prev_eq_any', 'next_eq_any', 'prev_ends_any', 'next_starts_any',
               'next2_starts_any', 'input_contains_any')
-_BOOL_KEYS = ('prev_month', 'next_digit')
+_BOOL_KEYS = ('prev_month', 'next_digit', 'word_boundary')
 _CHAR_TYPES = ('漢字', 'ひらがな', 'カタカナ', '英数', '記号')   # lib の CharType
 
 

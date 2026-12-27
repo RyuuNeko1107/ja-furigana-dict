@@ -97,11 +97,11 @@ jobs:
         uses: actions/cache@0057852bfaa89a56745cba8c7296529d2fc39830 # v4
         with:
           path: ~/furigana-cli
-          key: furigana-cli-0.6.9-${{ runner.os }}
+          key: furigana-cli-0.7.0-${{ runner.os }}
 
       - name: furigana CLI を install
         if: steps.cli.outputs.cache-hit != 'true'
-        run: cargo install ja-furigana-cli --version 0.6.9 --locked --root ~/furigana-cli
+        run: cargo install ja-furigana-cli --version 0.7.0 --locked --root ~/furigana-cli
 
       - name: 辞書を data/ の形に並べる
         run: |
