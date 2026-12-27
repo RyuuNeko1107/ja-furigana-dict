@@ -1,45 +1,45 @@
-# 清一色の麻雀読み (チンイーソー)。 話題語の追加と、 語の一部 (メロン / ドラマ) で切り替わらないことの固定
+# 清一色の麻雀読み (チンイツ)。 話題語の追加と、 語の一部 (メロン / ドラマ) で切り替わらないことの固定
 
 [[case]]
 input = "ホンイツより清一色"
 mode = "hiragana"
-expected = "ホンイツよりちんいーそー"
+expected = "ホンイツよりちんいつ"
 note = "麻雀の文"
 
 [[case]]
 input = "メンゼンで清一色"
 mode = "hiragana"
-expected = "メンゼンでちんいーそー"
+expected = "メンゼンでちんいつ"
 note = "麻雀の文"
 
 [[case]]
 input = "染め手の清一色"
 mode = "hiragana"
-expected = "そめてのちんいーそー"
+expected = "そめてのちんいつ"
 note = "麻雀の文"
 
 [[case]]
 input = "雀荘で清一色"
 mode = "hiragana"
-expected = "じゃんそうでちんいーそー"
+expected = "じゃんそうでちんいつ"
 note = "麻雀の文"
 
 [[case]]
 input = "清一色、ロン！"
 mode = "hiragana"
-expected = "ちんいーそー、ロン!"
+expected = "ちんいつ、ロン!"
 note = "麻雀の文"
 
 [[case]]
 input = "リーチツモ清一色"
 mode = "hiragana"
-expected = "リーチツモちんいーそー"
+expected = "リーチツモちんいつ"
 note = "麻雀の文"
 
 [[case]]
 input = "清一色ドラ3"
 mode = "hiragana"
-expected = "ちんいーそードラさん"
+expected = "ちんいつドラさん"
 note = "麻雀の文"
 
 [[case]]
@@ -147,11 +147,11 @@ note = "順子 / 東風 も同じ語の切れ目の扱い"
 [[case]]
 input = "清一色ドラ"
 mode = "hiragana"
-expected = "ちんいーそードラ"
+expected = "ちんいつドラ"
 note = "麻雀の文"
 
 [[case]]
 input = "清一色裏ドラ"
 mode = "hiragana"
-expected = "ちんいーそーうらドラ"
+expected = "ちんいつうらドラ"
 note = "麻雀の文"
