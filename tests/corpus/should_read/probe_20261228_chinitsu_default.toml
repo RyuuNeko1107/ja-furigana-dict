@@ -1,0 +1,658 @@
+# 清一色 = チンイツが基本 (2026-12-28 オーナー決定)。 一般語のセイイッショクは清一色に直接つながる並びがある時だけ
+
+[[case]]
+input = "清一色を狙う"
+mode = "hiragana"
+note = "基本の麻雀読み"
+
+[[case.targets]]
+surface = "清一色"
+reading = "ちんいつ"
+
+[[case]]
+input = "清一色できた"
+mode = "hiragana"
+note = "基本の麻雀読み"
+
+[[case.targets]]
+surface = "清一色"
+reading = "ちんいつ"
+
+[[case]]
+input = "メロンを食べながら清一色を狙う"
+mode = "hiragana"
+note = "基本の麻雀読み"
+
+[[case.targets]]
+surface = "清一色"
+reading = "ちんいつ"
+
+[[case]]
+input = "ドラマを見ながら清一色"
+mode = "hiragana"
+note = "基本の麻雀読み"
+
+[[case.targets]]
+surface = "清一色"
+reading = "ちんいつ"
+
+[[case]]
+input = "ドラえもんの清一色"
+mode = "hiragana"
+note = "基本の麻雀読み"
+
+[[case.targets]]
+surface = "清一色"
+reading = "ちんいつ"
+
+[[case]]
+input = "サロンで清一色"
+mode = "hiragana"
+note = "基本の麻雀読み"
+
+[[case.targets]]
+surface = "清一色"
+reading = "ちんいつ"
+
+[[case]]
+input = "清一色の女王"
+mode = "hiragana"
+note = "基本の麻雀読み"
+
+[[case.targets]]
+surface = "清一色"
+reading = "ちんいつ"
+
+[[case]]
+input = "清一色の手"
+mode = "hiragana"
+note = "基本の麻雀読み"
+
+[[case.targets]]
+surface = "清一色"
+reading = "ちんいつ"
+
+[[case]]
+input = "男性プロが清一色を上がった"
+mode = "hiragana"
+note = "基本の麻雀読み"
+
+[[case.targets]]
+surface = "清一色"
+reading = "ちんいつ"
+
+[[case]]
+input = "女性が清一色で勝った"
+mode = "hiragana"
+note = "基本の麻雀読み"
+
+[[case.targets]]
+surface = "清一色"
+reading = "ちんいつ"
+
+[[case]]
+input = "清一色の待ちが難しい"
+mode = "hiragana"
+note = "基本の麻雀読み"
+
+[[case.targets]]
+surface = "清一色"
+reading = "ちんいつ"
+
+[[case]]
+input = "清一色は役満ではない"
+mode = "hiragana"
+note = "基本の麻雀読み"
+
+[[case.targets]]
+surface = "清一色"
+reading = "ちんいつ"
+
+[[case]]
+input = "社員旅行で清一色を作った"
+mode = "hiragana"
+note = "基本の麻雀読み"
+
+[[case.targets]]
+surface = "清一色"
+reading = "ちんいつ"
+
+[[case]]
+input = "清一色の打ち方を男性に教わる"
+mode = "hiragana"
+note = "基本の麻雀読み"
+
+[[case.targets]]
+surface = "清一色"
+reading = "ちんいつ"
+
+[[case]]
+input = "清一色の男性"
+mode = "hiragana"
+note = "一般用法の並び"
+
+[[case.targets]]
+surface = "清一色"
+reading = "せいいっしょく"
+
+[[case]]
+input = "清一色の女性たち"
+mode = "hiragana"
+note = "一般用法の並び"
+
+[[case.targets]]
+surface = "清一色"
+reading = "せいいっしょく"
+
+[[case]]
+input = "清一色の男子校"
+mode = "hiragana"
+note = "一般用法の並び"
+
+[[case.targets]]
+surface = "清一色"
+reading = "せいいっしょく"
+
+[[case]]
+input = "清一色の女子会"
+mode = "hiragana"
+note = "一般用法の並び"
+
+[[case.targets]]
+surface = "清一色"
+reading = "せいいっしょく"
+
+[[case]]
+input = "清一色の男ばかり"
+mode = "hiragana"
+note = "一般用法の並び"
+
+[[case.targets]]
+surface = "清一色"
+reading = "せいいっしょく"
+
+[[case]]
+input = "清一色の女ばかり"
+mode = "hiragana"
+note = "一般用法の並び"
+
+[[case.targets]]
+surface = "清一色"
+reading = "せいいっしょく"
+
+[[case]]
+input = "清一色の男たち"
+mode = "hiragana"
+note = "一般用法の並び"
+
+[[case.targets]]
+surface = "清一色"
+reading = "せいいっしょく"
+
+[[case]]
+input = "清一色の女たち"
+mode = "hiragana"
+note = "一般用法の並び"
+
+[[case.targets]]
+surface = "清一色"
+reading = "せいいっしょく"
+
+[[case]]
+input = "清一色の男だけ"
+mode = "hiragana"
+note = "一般用法の並び"
+
+[[case.targets]]
+surface = "清一色"
+reading = "せいいっしょく"
+
+[[case]]
+input = "清一色の女だらけ"
+mode = "hiragana"
+note = "一般用法の並び"
+
+[[case.targets]]
+surface = "清一色"
+reading = "せいいっしょく"
+
+[[case]]
+input = "清一色の人たちが並ぶ"
+mode = "hiragana"
+note = "一般用法の並び"
+
+[[case.targets]]
+surface = "清一色"
+reading = "せいいっしょく"
+
+[[case]]
+input = "清一色の人々"
+mode = "hiragana"
+note = "一般用法の並び"
+
+[[case.targets]]
+surface = "清一色"
+reading = "せいいっしょく"
+
+[[case]]
+input = "清一色の人ばかり"
+mode = "hiragana"
+note = "一般用法の並び"
+
+[[case.targets]]
+surface = "清一色"
+reading = "せいいっしょく"
+
+[[case]]
+input = "清一色の顔ぶれ"
+mode = "hiragana"
+note = "一般用法の並び"
+
+[[case.targets]]
+surface = "清一色"
+reading = "せいいっしょく"
+
+[[case]]
+input = "清一色の面々"
+mode = "hiragana"
+note = "一般用法の並び"
+
+[[case.targets]]
+surface = "清一色"
+reading = "せいいっしょく"
+
+[[case]]
+input = "清一色のメンバー"
+mode = "hiragana"
+note = "一般用法の並び"
+
+[[case.targets]]
+surface = "清一色"
+reading = "せいいっしょく"
+
+[[case]]
+input = "清一色の集団"
+mode = "hiragana"
+note = "一般用法の並び"
+
+[[case.targets]]
+surface = "清一色"
+reading = "せいいっしょく"
+
+[[case]]
+input = "清一色の組織"
+mode = "hiragana"
+note = "一般用法の並び"
+
+[[case.targets]]
+surface = "清一色"
+reading = "せいいっしょく"
+
+[[case]]
+input = "清一色の職場"
+mode = "hiragana"
+note = "一般用法の並び"
+
+[[case.targets]]
+surface = "清一色"
+reading = "せいいっしょく"
+
+[[case]]
+input = "清一色の社会"
+mode = "hiragana"
+note = "一般用法の並び"
+
+[[case.targets]]
+surface = "清一色"
+reading = "せいいっしょく"
+
+[[case]]
+input = "清一色の業界"
+mode = "hiragana"
+note = "一般用法の並び"
+
+[[case.targets]]
+surface = "清一色"
+reading = "せいいっしょく"
+
+[[case]]
+input = "清一色の内閣"
+mode = "hiragana"
+note = "一般用法の並び"
+
+[[case.targets]]
+surface = "清一色"
+reading = "せいいっしょく"
+
+[[case]]
+input = "清一色の役員会"
+mode = "hiragana"
+note = "一般用法の並び"
+
+[[case.targets]]
+surface = "清一色"
+reading = "せいいっしょく"
+
+[[case]]
+input = "清一色の社員"
+mode = "hiragana"
+note = "一般用法の並び"
+
+[[case.targets]]
+surface = "清一色"
+reading = "せいいっしょく"
+
+[[case]]
+input = "清一色の議員団"
+mode = "hiragana"
+note = "一般用法の並び"
+
+[[case.targets]]
+surface = "清一色"
+reading = "せいいっしょく"
+
+[[case]]
+input = "清一色の服を着る"
+mode = "hiragana"
+note = "一般用法の並び"
+
+[[case.targets]]
+surface = "清一色"
+reading = "せいいっしょく"
+
+[[case]]
+input = "清一色の衣装"
+mode = "hiragana"
+note = "一般用法の並び"
+
+[[case.targets]]
+surface = "清一色"
+reading = "せいいっしょく"
+
+[[case]]
+input = "清一色の制服"
+mode = "hiragana"
+note = "一般用法の並び"
+
+[[case.targets]]
+surface = "清一色"
+reading = "せいいっしょく"
+
+[[case]]
+input = "清一色のスーツ"
+mode = "hiragana"
+note = "一般用法の並び"
+
+[[case.targets]]
+surface = "清一色"
+reading = "せいいっしょく"
+
+[[case]]
+input = "男ばかりの清一色"
+mode = "hiragana"
+note = "一般用法の並び"
+
+[[case.targets]]
+surface = "清一色"
+reading = "せいいっしょく"
+
+[[case]]
+input = "女ばかりの清一色"
+mode = "hiragana"
+note = "一般用法の並び"
+
+[[case.targets]]
+surface = "清一色"
+reading = "せいいっしょく"
+
+[[case]]
+input = "男性ばかりの清一色"
+mode = "hiragana"
+note = "一般用法の並び"
+
+[[case.targets]]
+surface = "清一色"
+reading = "せいいっしょく"
+
+[[case]]
+input = "女性ばかりの清一色"
+mode = "hiragana"
+note = "一般用法の並び"
+
+[[case.targets]]
+surface = "清一色"
+reading = "せいいっしょく"
+
+[[case]]
+input = "男だけの清一色"
+mode = "hiragana"
+note = "一般用法の並び"
+
+[[case.targets]]
+surface = "清一色"
+reading = "せいいっしょく"
+
+[[case]]
+input = "女だけの清一色"
+mode = "hiragana"
+note = "一般用法の並び"
+
+[[case.targets]]
+surface = "清一色"
+reading = "せいいっしょく"
+
+[[case]]
+input = "男性だけの清一色"
+mode = "hiragana"
+note = "一般用法の並び"
+
+[[case.targets]]
+surface = "清一色"
+reading = "せいいっしょく"
+
+[[case]]
+input = "女性だけの清一色"
+mode = "hiragana"
+note = "一般用法の並び"
+
+[[case.targets]]
+surface = "清一色"
+reading = "せいいっしょく"
+
+[[case]]
+input = "重役を親族で固め清一色で固めた"
+mode = "hiragana"
+note = "一般用法の並び"
+
+[[case.targets]]
+surface = "清一色"
+reading = "せいいっしょく"
+
+[[case]]
+input = "清一色で固まる"
+mode = "hiragana"
+note = "一般用法の並び"
+
+[[case.targets]]
+surface = "清一色"
+reading = "せいいっしょく"
+
+[[case]]
+input = "清一色で占められた議会"
+mode = "hiragana"
+note = "一般用法の並び"
+
+[[case.targets]]
+surface = "清一色"
+reading = "せいいっしょく"
+
+[[case]]
+input = "町が清一色に染まる"
+mode = "hiragana"
+note = "一般用法の並び"
+
+[[case.targets]]
+surface = "清一色"
+reading = "せいいっしょく"
+
+[[case]]
+input = "顔ぶれは清一色"
+mode = "hiragana"
+note = "一般用法の並び"
+
+[[case.targets]]
+surface = "清一色"
+reading = "せいいっしょく"
+
+[[case]]
+input = "顔ぶれが清一色だ"
+mode = "hiragana"
+note = "一般用法の並び"
+
+[[case.targets]]
+surface = "清一色"
+reading = "せいいっしょく"
+
+[[case]]
+input = "メンバーは清一色"
+mode = "hiragana"
+note = "一般用法の並び"
+
+[[case.targets]]
+surface = "清一色"
+reading = "せいいっしょく"
+
+[[case]]
+input = "メンバーが清一色だ"
+mode = "hiragana"
+note = "一般用法の並び"
+
+[[case.targets]]
+surface = "清一色"
+reading = "せいいっしょく"
+
+[[case]]
+input = "役員は清一色"
+mode = "hiragana"
+note = "一般用法の並び"
+
+[[case.targets]]
+surface = "清一色"
+reading = "せいいっしょく"
+
+[[case]]
+input = "役員が清一色"
+mode = "hiragana"
+note = "一般用法の並び"
+
+[[case.targets]]
+surface = "清一色"
+reading = "せいいっしょく"
+
+[[case]]
+input = "社員は清一色"
+mode = "hiragana"
+note = "一般用法の並び"
+
+[[case.targets]]
+surface = "清一色"
+reading = "せいいっしょく"
+
+[[case]]
+input = "社員が清一色"
+mode = "hiragana"
+note = "一般用法の並び"
+
+[[case.targets]]
+surface = "清一色"
+reading = "せいいっしょく"
+
+[[case]]
+input = "麻雀部は清一色の男性ばかり"
+mode = "hiragana"
+note = "一般用法の並び"
+
+[[case.targets]]
+surface = "清一色"
+reading = "せいいっしょく"
+
+[[case]]
+input = "清一色の男性ばかりの半荘"
+mode = "hiragana"
+note = "一般用法の並び"
+
+[[case.targets]]
+surface = "清一色"
+reading = "せいいっしょく"
+
+[[case]]
+input = "サロンの順子さん"
+mode = "hiragana"
+note = "語の一部 (ロン・ツモ・ドラ・立直・リーチ・東風) では麻雀読みにしない"
+
+[[case.targets]]
+surface = "順子"
+reading = "じゅんこ"
+
+[[case]]
+input = "マツモトの順子さん"
+mode = "hiragana"
+note = "語の一部 (ロン・ツモ・ドラ・立直・リーチ・東風) では麻雀読みにしない"
+
+[[case.targets]]
+surface = "順子"
+reading = "じゅんこ"
+
+[[case]]
+input = "ドラえもんと順子さん"
+mode = "hiragana"
+note = "語の一部 (ロン・ツモ・ドラ・立直・リーチ・東風) では麻雀読みにしない"
+
+[[case.targets]]
+surface = "順子"
+reading = "じゅんこ"
+
+[[case]]
+input = "独立直後の順子さん"
+mode = "hiragana"
+note = "語の一部 (ロン・ツモ・ドラ・立直・リーチ・東風) では麻雀読みにしない"
+
+[[case.targets]]
+surface = "順子"
+reading = "じゅんこ"
+
+[[case]]
+input = "アウトリーチの順子さん"
+mode = "hiragana"
+note = "語の一部 (ロン・ツモ・ドラ・立直・リーチ・東風) では麻雀読みにしない"
+
+[[case.targets]]
+surface = "順子"
+reading = "じゅんこ"
+
+[[case]]
+input = "関東風が好きな順子さん"
+mode = "hiragana"
+note = "語の一部 (ロン・ツモ・ドラ・立直・リーチ・東風) では麻雀読みにしない"
+
+[[case.targets]]
+surface = "順子"
+reading = "じゅんこ"
+
+[[case]]
+input = "メロンと東風"
+mode = "hiragana"
+note = "語の一部では麻雀読みにしない"
+
+[[case.targets]]
+surface = "東風"
+reading = "こち"
+
+[[case]]
+input = "ドラマと東風"
+mode = "hiragana"
+note = "語の一部では麻雀読みにしない"
+
+[[case.targets]]
+surface = "東風"
+reading = "こち"
