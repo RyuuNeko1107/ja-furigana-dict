@@ -114,13 +114,13 @@ git に commit されている master HEAD の状態を基準にする。
 | [`core/jukugo/society/games.toml`](core/jukugo/society/games.toml) | 133 | 4.4 KB | (用途未設定 — ファイル冒頭に `[meta] description = "..."` を追加) |
 | [`core/jukugo/society/specialized.toml`](core/jukugo/society/specialized.toml) | 111 | 6.4 KB | 専門用語 (医学 / 軍事 / 法学 / 経済 / IT / 工学) |
 | [`core/jukugo/society/law.toml`](core/jukugo/society/law.toml) | 70 | 2.7 KB | 法律 / 司法 (民法 / 刑法 / 訴訟 / 会社法 / 相続) |
-| [`core/jukugo/society/mahjong.toml`](core/jukugo/society/mahjong.toml) | 65 | 7.3 KB | (用途未設定 — ファイル冒頭に `[meta] description = "..."` を追加) |
+| [`core/jukugo/society/mahjong.toml`](core/jukugo/society/mahjong.toml) | 65 | 6.6 KB | (用途未設定 — ファイル冒頭に `[meta] description = "..."` を追加) |
 | [`core/jukugo/society/sports.toml`](core/jukugo/society/sports.toml) | 59 | 4.2 KB | 近代スポーツ / 球技 / 陸上 / 水泳 / 体操 / 大会 |
 | [`core/jukugo/society/shogi.toml`](core/jukugo/society/shogi.toml) | 14 | 1.1 KB | (用途未設定 — ファイル冒頭に `[meta] description = "..."` を追加) |
 | [`core/jukugo/society/fishing.toml`](core/jukugo/society/fishing.toml) | 10 | 669 B | (用途未設定 — ファイル冒頭に `[meta] description = "..."` を追加) |
 | [`core/jukugo/society/politics.toml`](core/jukugo/society/politics.toml) | 10 | 883 B | 政治 / 行政 / 立法 / 司法 / 国際関係 |
 | [`core/jukugo/society/horse_racing.toml`](core/jukugo/society/horse_racing.toml) | 9 | 798 B | (用途未設定 — ファイル冒頭に `[meta] description = "..."` を追加) |
-| **小計** (14 ファイル) | **4,098** | **154 KB** | |
+| **小計** (14 ファイル) | **4,098** | **153 KB** | |
 
 #### 固有名詞
 
@@ -791,6 +791,7 @@ QA は **corpus 回帰** (`tests/corpus/should_read.toml` 等の永続スナッ�
 |  | [`tests/corpus/should_read/probe_20261015_sample_misreads.toml`](tests/corpus/should_read/probe_20261015_sample_misreads.toml) | 7 |
 |  | [`tests/corpus/should_read/probe_20261015_sns_misreads.toml`](tests/corpus/should_read/probe_20261015_sns_misreads.toml) | 47 |
 |  | [`tests/corpus/should_read/probe_20261227_mahjong_words.toml`](tests/corpus/should_read/probe_20261227_mahjong_words.toml) | 28 |
+|  | [`tests/corpus/should_read/probe_20261228_chinitsu_default.toml`](tests/corpus/should_read/probe_20261228_chinitsu_default.toml) | 0 |
 |  | [`tests/corpus/should_read/probe_round17_wiki_tech_20261101.toml`](tests/corpus/should_read/probe_round17_wiki_tech_20261101.toml) | 19 |
 |  | [`tests/corpus/should_read/probe_round18_news_law_20261101.toml`](tests/corpus/should_read/probe_round18_news_law_20261101.toml) | 24 |
 |  | [`tests/corpus/should_read/probe_round19_mixed_20261101.toml`](tests/corpus/should_read/probe_round19_mixed_20261101.toml) | 22 |
