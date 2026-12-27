@@ -1,0 +1,157 @@
+# 清一色の麻雀読み (チンイーソー)。 話題語の追加と、 語の一部 (メロン / ドラマ) で切り替わらないことの固定
+
+[[case]]
+input = "ホンイツより清一色"
+mode = "hiragana"
+expected = "ホンイツよりちんいーそー"
+note = "麻雀の文"
+
+[[case]]
+input = "メンゼンで清一色"
+mode = "hiragana"
+expected = "メンゼンでちんいーそー"
+note = "麻雀の文"
+
+[[case]]
+input = "染め手の清一色"
+mode = "hiragana"
+expected = "そめてのちんいーそー"
+note = "麻雀の文"
+
+[[case]]
+input = "雀荘で清一色"
+mode = "hiragana"
+expected = "じゃんそうでちんいーそー"
+note = "麻雀の文"
+
+[[case]]
+input = "清一色、ロン！"
+mode = "hiragana"
+expected = "ちんいーそー、ロン!"
+note = "麻雀の文"
+
+[[case]]
+input = "リーチツモ清一色"
+mode = "hiragana"
+expected = "リーチツモちんいーそー"
+note = "麻雀の文"
+
+[[case]]
+input = "清一色ドラ3"
+mode = "hiragana"
+expected = "ちんいーそードラさん"
+note = "麻雀の文"
+
+[[case]]
+input = "清一色"
+mode = "hiragana"
+expected = "せいいっしょく"
+note = "麻雀の文ではない (語の一部は話題語にしない)"
+
+[[case]]
+input = "清一色、できた！"
+mode = "hiragana"
+expected = "せいいっしょく、できた!"
+note = "麻雀の文ではない (語の一部は話題語にしない)"
+
+[[case]]
+input = "今日は清一色で上がれた"
+mode = "hiragana"
+expected = "きょうはせいいっしょくであがれた"
+note = "麻雀の文ではない (語の一部は話題語にしない)"
+
+[[case]]
+input = "このドラマの出演者は清一色の男性だ"
+mode = "hiragana"
+expected = "このドラマのしゅつえんしゃはせいいっしょくのだんせいだ"
+note = "麻雀の文ではない (語の一部は話題語にしない)"
+
+[[case]]
+input = "メロンを食べながら清一色を狙う"
+mode = "hiragana"
+expected = "メロンをたべながらせいいっしょくをねらう"
+note = "麻雀の文ではない (語の一部は話題語にしない)"
+
+[[case]]
+input = "サロンの客は清一色の男性だ"
+mode = "hiragana"
+expected = "サロンのきゃくはせいいっしょくのだんせいだ"
+note = "麻雀の文ではない (語の一部は話題語にしない)"
+
+[[case]]
+input = "ドラえもんの映画は清一色だ"
+mode = "hiragana"
+expected = "ドラえもんのえいがはせいいっしょくだ"
+note = "麻雀の文ではない (語の一部は話題語にしない)"
+
+[[case]]
+input = "マツモトさんの職場は清一色の男性だ"
+mode = "hiragana"
+expected = "マツモトさんのしょくばはせいいっしょくのだんせいだ"
+note = "麻雀の文ではない (語の一部は話題語にしない)"
+
+[[case]]
+input = "独立直後の役員は清一色だ"
+mode = "hiragana"
+expected = "どくりつちょくごのやくいんはせいいっしょくだ"
+note = "麻雀の文ではない (語の一部は話題語にしない)"
+
+[[case]]
+input = "関東風の味付けで清一色の食卓"
+mode = "hiragana"
+expected = "かんとうふうのあじつけでせいいっしょくのしょくたく"
+note = "麻雀の文ではない (語の一部は話題語にしない)"
+
+[[case]]
+input = "位牌の前で清一色の服を着る"
+mode = "hiragana"
+expected = "いはいのまえでせいいっしょくのふくをきる"
+note = "麻雀の文ではない (語の一部は話題語にしない)"
+
+[[case]]
+input = "アウトリーチ活動の担当は清一色の男性だ"
+mode = "hiragana"
+expected = "アウトリーチかつどうのたんとうはせいいっしょくのだんせいだ"
+note = "麻雀の文ではない (語の一部は話題語にしない)"
+
+[[case]]
+input = "メンゼンの順子"
+mode = "hiragana"
+expected = "メンゼンのしゅんつ"
+note = "順子 / 東風 も同じ語の切れ目の扱い"
+
+[[case]]
+input = "メロンを順子さんと食べた"
+mode = "hiragana"
+expected = "メロンをじゅんこさんとたべた"
+note = "順子 / 東風 も同じ語の切れ目の扱い"
+
+[[case]]
+input = "ドラマを順子さんと見た"
+mode = "hiragana"
+expected = "ドラマをじゅんこさんとみた"
+note = "順子 / 東風 も同じ語の切れ目の扱い"
+
+[[case]]
+input = "位牌の前で順子さんと会った"
+mode = "hiragana"
+expected = "いはいのまえでじゅんこさんとあった"
+note = "順子 / 東風 も同じ語の切れ目の扱い"
+
+[[case]]
+input = "東風が吹いてロングヘアが揺れる"
+mode = "hiragana"
+expected = "こちがふいてロングヘアがゆれる"
+note = "順子 / 東風 も同じ語の切れ目の扱い"
+
+[[case]]
+input = "清一色ドラ"
+mode = "hiragana"
+expected = "ちんいーそードラ"
+note = "麻雀の文"
+
+[[case]]
+input = "清一色裏ドラ"
+mode = "hiragana"
+expected = "ちんいーそーうらドラ"
+note = "麻雀の文"
