@@ -24,14 +24,14 @@ git に commit されている master HEAD の状態を基準にする。
 | カテゴリ | エントリ数 | サイズ |
 |---|---:|---:|
 | [**単漢字**](#単漢字) (`core/unihan/*`、 水準別 5 ファイル) | **40,654** | **728 KB** |
-| [**熟語**](#熟語) (`core/jukugo/*`、手動 PR メンテ) | **53,018** | **2.08 MB** |
+| [**熟語**](#熟語) (`core/jukugo/*`、手動 PR メンテ) | **53,019** | **2.08 MB** |
 | [**作品造語**](#作品造語) (`core/works/*`、作品単位 1 ファイル) | **1,706** | **133 KB** |
 | [**外来語**](#外来語) (`core/loanwords/*`、IT 用語等の英字 surface) | **3,717** | **102 KB** |
 | [**分類前 inbox**](#分類前-inbox) (`core/_inbox.toml`、 後で振り分ける一時置き場) | **1,561** | **126 KB** |
 | [**単漢字 [[kanji]] format**](#単漢字-kanji-format) (`core/kanji/*`、 default + 文脈分岐 reading) | **2,796** | **404 KB** |
 | [**異体字**](#異体字) (`rules/compat.toml`) | **436** | **6.1 KB** |
 | [**エンジンルール**](#エンジンルール) (`rules/`) | **1,119** | **84 KB** |
-| **合計** | **105,007** | **3.63 MB** |
+| **合計** | **105,008** | **3.63 MB** |
 <!-- AUTO-GENERATED:SUMMARY:END -->
 
 ## 内訳
@@ -56,7 +56,7 @@ git に commit されている master HEAD の状態を基準にする。
 
 `core/jukugo/<genre>/*` — 手動 PR メンテのジャンル別 jukugo (≥ 2 字 surface)。 lib の Step 3 (jukugo lookup) で Lindera より優先採用。 各 genre dir の `_genre.toml` がカテゴリ description を持つ。
 
-**合計**: 53,018 件 / 2.08 MB (genre 6 区分)
+**合計**: 53,019 件 / 2.08 MB (genre 6 区分)
 
 #### 自然・生命
 
@@ -114,13 +114,13 @@ git に commit されている master HEAD の状態を基準にする。
 | [`core/jukugo/society/games.toml`](core/jukugo/society/games.toml) | 133 | 4.4 KB | (用途未設定 — ファイル冒頭に `[meta] description = "..."` を追加) |
 | [`core/jukugo/society/specialized.toml`](core/jukugo/society/specialized.toml) | 111 | 6.4 KB | 専門用語 (医学 / 軍事 / 法学 / 経済 / IT / 工学) |
 | [`core/jukugo/society/law.toml`](core/jukugo/society/law.toml) | 70 | 2.7 KB | 法律 / 司法 (民法 / 刑法 / 訴訟 / 会社法 / 相続) |
-| [`core/jukugo/society/mahjong.toml`](core/jukugo/society/mahjong.toml) | 64 | 4.3 KB | (用途未設定 — ファイル冒頭に `[meta] description = "..."` を追加) |
+| [`core/jukugo/society/mahjong.toml`](core/jukugo/society/mahjong.toml) | 65 | 7.3 KB | (用途未設定 — ファイル冒頭に `[meta] description = "..."` を追加) |
 | [`core/jukugo/society/sports.toml`](core/jukugo/society/sports.toml) | 59 | 4.2 KB | 近代スポーツ / 球技 / 陸上 / 水泳 / 体操 / 大会 |
 | [`core/jukugo/society/shogi.toml`](core/jukugo/society/shogi.toml) | 14 | 1.1 KB | (用途未設定 — ファイル冒頭に `[meta] description = "..."` を追加) |
 | [`core/jukugo/society/fishing.toml`](core/jukugo/society/fishing.toml) | 10 | 669 B | (用途未設定 — ファイル冒頭に `[meta] description = "..."` を追加) |
 | [`core/jukugo/society/politics.toml`](core/jukugo/society/politics.toml) | 10 | 883 B | 政治 / 行政 / 立法 / 司法 / 国際関係 |
 | [`core/jukugo/society/horse_racing.toml`](core/jukugo/society/horse_racing.toml) | 9 | 798 B | (用途未設定 — ファイル冒頭に `[meta] description = "..."` を追加) |
-| **小計** (14 ファイル) | **4,097** | **151 KB** | |
+| **小計** (14 ファイル) | **4,098** | **154 KB** | |
 
 #### 固有名詞
 
@@ -423,7 +423,7 @@ QA は **corpus 回帰** (`tests/corpus/should_read.toml` 等の永続スナッ�
 <!-- AUTO-GENERATED:QA:BEGIN -->
 ### Corpus (回帰)
 
-**合計**: should_read 15647 ケース / should_not_read_yet 1 ケース / out_of_scope 0 ケース
+**合計**: should_read 15675 ケース / should_not_read_yet 1 ケース / out_of_scope 0 ケース
 
 | バケット | ファイル | ケース数 |
 |---|---|---:|
@@ -790,6 +790,7 @@ QA は **corpus 回帰** (`tests/corpus/should_read.toml` 等の永続スナッ�
 |  | [`tests/corpus/should_read/probe_20261013_symbols2.toml`](tests/corpus/should_read/probe_20261013_symbols2.toml) | 14 |
 |  | [`tests/corpus/should_read/probe_20261015_sample_misreads.toml`](tests/corpus/should_read/probe_20261015_sample_misreads.toml) | 7 |
 |  | [`tests/corpus/should_read/probe_20261015_sns_misreads.toml`](tests/corpus/should_read/probe_20261015_sns_misreads.toml) | 47 |
+|  | [`tests/corpus/should_read/probe_20261227_mahjong_words.toml`](tests/corpus/should_read/probe_20261227_mahjong_words.toml) | 28 |
 |  | [`tests/corpus/should_read/probe_round17_wiki_tech_20261101.toml`](tests/corpus/should_read/probe_round17_wiki_tech_20261101.toml) | 19 |
 |  | [`tests/corpus/should_read/probe_round18_news_law_20261101.toml`](tests/corpus/should_read/probe_round18_news_law_20261101.toml) | 24 |
 |  | [`tests/corpus/should_read/probe_round19_mixed_20261101.toml`](tests/corpus/should_read/probe_round19_mixed_20261101.toml) | 22 |
