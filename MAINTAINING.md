@@ -128,6 +128,8 @@ checks** として branch protection から監視されている:
 の push / PR merge が branch protection で reject される。
 
 ### Release (`release.yml`)
+- 公開の前に回帰テスト (`.github/actions/regression`: corpus + inline test) を走らせ、 失敗したら公開しない。
+  furigana CLI の版はこの action で固定していて、 Validate と共通
 - 起動: `v*` tag push / `workflow_dispatch` (tag 指定) / daily-release.yml からの `workflow_call`
 - asset: `furigana-dict-<tag>.tar.gz` + `.sha256`、 inline test だけを集めた
   `furigana-dict-<tag>-tests.tar.gz` + `.sha256`、 前回 tag との差分 `furigana-dict-<tag>-DIFF.md`
@@ -138,6 +140,7 @@ checks** として branch protection から監視されている:
   (旧 semver tag は legacy の `v0.1.0` だけ残置)
 
 ### Daily auto-release (`daily-release.yml`)
+- 最初に回帰テストを走らせ、 失敗したら tag を打たない (直せば次の回で release される)
 - JST 00:00 に cron 起動 (実行は 2〜3 時間遅れることがある)
 - 前回 tag 以降 core/ または rules/ に変更があれば、CalVer (`vYYYY.MM.DD`) tag を打ち、
   `release.yml` を `workflow_call` で呼んで release を作る (PAT 不要、 GITHUB_TOKEN のみ)
