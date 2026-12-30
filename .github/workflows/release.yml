@@ -18,6 +18,14 @@ on:
         description: 'Release tag'
         required: true
         type: string
+      # daily-release.yml は tag を打つ前に同じ commit を検査済みなので省く。 ここで 2 回目が
+      # 一時的な理由で落ちると、 release の無い tag が残り、 次に辞書が変わるまで公開されない。
+      # tag push / workflow_dispatch にはこの入力が無く、 必ず検査する
+      skip_regression:
+        description: 'caller が同じ commit で回帰テストを済ませている'
+        required: false
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -26,6 +34,7 @@ jobs:
   # 読みの回帰テストが通らない辞書は公開しない
   regression:
     name: 回帰テスト (corpus + inline test)
+    if: ${{ !inputs.skip_regression }}
     runs-on: ubuntu-latest
     permissions:
       contents: read
@@ -36,6 +45,8 @@ jobs:
   package:
     name: Package + Release
     needs: regression
+    # 省いた時 (skipped) も package は走らせる。 失敗・中止なら公開しない
+    if: ${{ !cancelled() && (needs.regression.result == 'success' || (inputs.skip_regression && needs.regression.result == 'skipped')) }}
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6

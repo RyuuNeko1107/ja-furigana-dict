@@ -129,7 +129,8 @@ checks** として branch protection から監視されている:
 
 ### Release (`release.yml`)
 - 公開の前に回帰テスト (`.github/actions/regression`: corpus + inline test) を走らせ、 失敗したら公開しない。
-  furigana CLI の版はこの action で固定していて、 Validate と共通
+  furigana CLI の版はこの action で固定していて、 Validate と共通。
+  daily-release から呼ぶ時だけは、 tag を打つ前に検査済みなので省く (`skip_regression`)
 - 起動: `v*` tag push / `workflow_dispatch` (tag 指定) / daily-release.yml からの `workflow_call`
 - asset: `furigana-dict-<tag>.tar.gz` + `.sha256`、 inline test だけを集めた
   `furigana-dict-<tag>-tests.tar.gz` + `.sha256`、 前回 tag との差分 `furigana-dict-<tag>-DIFF.md`

@@ -124,6 +124,7 @@ jobs:
     uses: ./.github/workflows/release.yml
     with:
       tag: ${{ needs.maybe-release.outputs.tag }}
+      skip_regression: true
     permissions:
       contents: write
     secrets: inherit
