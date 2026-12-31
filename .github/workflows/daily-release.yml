@@ -28,8 +28,19 @@ permissions:
   contents: write
 
 jobs:
+  # tag を打つ前に検査する (打った後で落ちると、 release の無い tag が残って次回の差分判定がずれる)
+  regression:
+    name: 回帰テスト (corpus + inline test)
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+      - uses: ./.github/actions/regression
+
   maybe-release:
     name: 差分があれば日付 tag を打つ
+    needs: regression
     runs-on: ubuntu-latest
     outputs:
       skip: ${{ steps.diff.outputs.skip }}
@@ -113,6 +124,7 @@ jobs:
     uses: ./.github/workflows/release.yml
     with:
       tag: ${{ needs.maybe-release.outputs.tag }}
+      skip_regression: true
     permissions:
       contents: write
     secrets: inherit
