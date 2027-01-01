@@ -1,0 +1,47 @@
+# 第99回: 人を指す 方 = かた (直後の並びで見る)
+
+[[case]]
+input = "ご入用の方はこちらから"
+mode = "hiragana"
+expected = "ごにゅうようのかたはこちらから"
+
+[[case]]
+input = "描いている方がいて嬉しい"
+mode = "hiragana"
+expected = "かいているかたがいてうれしい"
+
+[[case]]
+input = "好きな方いらっしゃいますか"
+mode = "hiragana"
+expected = "すきなかたいらっしゃいますか"
+
+[[case]]
+input = "クリエイターの方ですか?"
+mode = "hiragana"
+expected = "クリエイターのかたですか?"
+
+[[case]]
+input = "作品を作りたい方へ"
+mode = "hiragana"
+expected = "さくひんをつくりたいかたへ"
+
+[[case]]
+input = "お店の方へ向かう"
+mode = "hiragana"
+expected = "おみせのほうへむかう"
+
+[[case]]
+input = "こっちの方ですから"
+mode = "hiragana"
+expected = "こっちのほうですから"
+
+[[case]]
+input = "右の方がいい"
+mode = "hiragana"
+expected = "みぎのほうがいい"
+
+[[case]]
+input = "頭の下の方がいたい"
+mode = "hiragana"
+expected = "あたまのしたのほうがいたい"
+
